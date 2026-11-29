@@ -426,6 +426,252 @@
          </article>
 
          <!-- Module 2.1 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>Designing for People: Perception, Attention, and Empathy in Human-Centered Design</h2>
+            </header>
+            <h3>Who Is This Actually For?</h3>
+            <p>
+               In my last two posts, I wrote about a hunting outfitter's booking website: how a deposit change broke the
+               payment page, and how the site kept living and changing long after launch. Both lessons were about the
+               system. This post is about the people using it. Later in this course, I redesigned that booking journey as a
+               mobile prototype, and the most useful question I asked during the whole project was not "How do I build
+               this?" It was "What is the hunter on the other end of this screen actually seeing, thinking, and trying to
+               do?"
+            </p>
+            <p>
+               That question is the heart of designing for people. A system can be technically correct and still fail if
+               the people using it cannot see what matters, cannot decide what to do next, or do not trust it. Designing for
+               people means starting with human perception, attention, and needs, and letting those shape every decision
+               that follows.
+            </p>
+
+            <h3>What Is Human-Centered Design?</h3>
+            <p>
+               Human-centered design (HCD) is an approach that puts the people who will use a product at the center of how
+               it is planned, built, and tested. Instead of designing around what the technology can do or what the
+               business wants to sell, HCD starts by understanding real users, their goals, their limits, and the
+               situations they are in, and then designs to fit them. Two of the most influential descriptions of HCD come
+               from very different places: an international standard and a design studio's field guide.
+            </p>
+
+            <h3>Two Perspectives: ISO 9241-210 and IDEO's Field Guide</h3>
+            <h4>ISO 9241-210: Human-Centered Design as a Disciplined Process</h4>
+            <p>
+               <a href="https://www.iso.org/standard/77520.html">ISO 9241-210</a>, officially titled "Ergonomics of
+               human-system interaction, Part 210: Human-centred design for interactive systems," is one of the oldest and
+               most widely used approaches in the usability world. Franz and Kauer-Franz (2024) note that it was first
+               published in 1999 and that its basic idea has stayed the same for more than 20 years: place users, with their
+               needs and requirements, at the center of development (p. 82). The standard expects design to be based on a
+               real understanding of users, tasks, and the working environment, and it makes clear that research done at a
+               desk is not enough. Users have to be directly involved, their feedback has to be collected, and the design
+               has to be revised based on what they say (Franz &amp; Kauer-Franz, 2024, p. 82).
+            </p>
+            <p>
+               The standard turns that idea into a repeatable process of six steps: plan the human-centered design process,
+               understand and specify the context of use, specify the user requirements, produce design solutions, evaluate
+               the design against the requirements, and finish when the design solutions meet the user requirements, iterating
+               wherever needed (Franz &amp; Kauer-Franz, 2024, p. 83). It also calls for an interdisciplinary team, drawing on
+               strategic, development, marketing, design, and expert perspectives (pp. 82&ndash;83). One line from the reading
+               stuck with me: a project only truly counts as human-centered if the users' perspective is brought in regularly
+               and actively; that part is not optional, it is a duty (p. 83).
+            </p>
+            <p>
+               What stands out to me about ISO 9241-210 is its tone. It treats human-centered design as something that can be
+               planned, documented, and checked. User requirements should be auditable, so everyone can tell whether a
+               requirement has been met (Franz &amp; Kauer-Franz, 2024, p. 86), and designs should be evaluated with real
+               users, because expert reviews alone usually cannot tell you whether people will accept a solution or whether it
+               fits their tasks (p. 87). The process can also plug into either a waterfall or an agile project (p. 82), which
+               connects naturally to the life cycle models from my last post.
+            </p>
+
+            <h4>IDEO's Field Guide: Human-Centered Design as a Mindset</h4>
+            <p>
+               <a href="https://www.designkit.org/resources/1.html">The Field Guide to Human-Centered Design</a> from
+               IDEO.org takes a very different approach. It begins with the belief that the people who face a problem every
+               day are the ones who hold the key to its answer, and it invites designers to work with communities, understand
+               people deeply, generate many ideas, and create solutions rooted in real needs (IDEO.org, 2015, p. 9). The guide
+               organizes the work into three phases, inspiration, ideation, and implementation (p. 11), and aims for solutions
+               that are desirable to people, feasible to build, and viable to sustain (p. 13).
+            </p>
+            <p>
+               Just as important as the process are the seven mindsets behind it: empathy, optimism, iteration, creative
+               confidence, making, embracing ambiguity, and learning from failure (IDEO.org, 2015, p. 10). The guide describes
+               empathy as the capacity to step into other people's shoes and understand their lives (p. 22), and it treats
+               iteration as essential because designers rarely get it right the first time (p. 25).
+            </p>
+
+            <h4>Comparing the Two</h4>
+            <p>
+               At first glance, these two sources look like opposites. ISO reads like an engineering specification. IDEO
+               reads like an invitation to go out and listen. But I see them as two halves of the same practice:
+            </p>
+            <ul>
+               <li><strong>Shared core:</strong> Both put users at the center, both insist on involving real people, and both
+                  treat design as iterative rather than one-and-done.</li>
+               <li><strong>Different emphasis:</strong> ISO focuses on <em>process and evidence</em>: requirements,
+                  evaluation, and accountability. IDEO focuses on <em>empathy and exploration</em>: curiosity, prototyping,
+                  and comfort with not knowing the answer yet.</li>
+               <li><strong>Different audiences:</strong> ISO speaks to the project manager who has to justify decisions.
+                  IDEO speaks to the designer in the field trying to understand someone's life.</li>
+            </ul>
+            <p>
+               As someone working toward IT leadership, I find that I need both. Empathy without structure produces great
+               insights that never get built. Structure without empathy produces well-documented systems that nobody
+               enjoys using. IDEO tells me <em>why</em> to talk to the hunter booking a trip. ISO tells me <em>how</em> to
+               make sure what I learned actually shows up in the final product and gets tested.
+            </p>
+
+            <h3>Perception and Visual Hierarchy: What People Actually See</h3>
+            <p>
+               Empathy matters, but people also share some very human limits in how they see and process information.
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes this point from the very first chapter: our
+               perception is biased by our past experience, our current context, and our goals (Johnson, 2021, p. 1). When
+               experienced web users visit a new site, they expect to find familiar parts, like a site name, navigation, and a
+               checkout step with payment, and they often act on what they expect to see rather than what is actually on the
+               screen (p. 3). That is why Johnson recommends placing controls and information in consistent locations
+               (p. 11). Designing for people means designing for those limits.
+            </p>
+            <p>
+               Johnson also explains that our vision is built to find structure. The Gestalt principles of Proximity and
+               Similarity mean that items placed close together, or that look alike, are seen as belonging together
+               (Johnson, 2021, pp. 15&ndash;19). Information that is structured and brief is faster to scan than the same
+               information written as a block of text (pp. 31&ndash;32). Our eyes respond to contrast and edges more than to
+               absolute color (p. 43), color should never be the only way meaning is shown (p. 54), and because peripheral
+               vision is poor, important messages like errors belong right where the user is already looking (p. 66).
+            </p>
+            <p>
+               One of the most important tools for working with these limits is visual hierarchy, the way a design signals
+               what is most important and where to look first.
+            </p>
+            <p>
+               Kelley Gordon of the Nielsen Norman Group explains that visual hierarchy is created mainly through color
+               and contrast, scale, and grouping (Gordon, 2021), which lines up closely with what Johnson describes about
+               contrast and the Gestalt principles. Elements that contrast with their surroundings draw the eye
+               first, larger elements attract more attention, and proximity, white space, and borders tell people which
+               items belong together (Gordon, 2021). Her article,
+               <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">Visual Hierarchy in UX:
+               Definition</a>, is a good, short read on this.
+            </p>
+            <p>
+               I used these ideas directly in my booking prototype. Here are four examples of how perception and visual
+               hierarchy affect usability:
+            </p>
+            <ol>
+               <li>
+                  <strong>One loud button per screen.</strong> I used a bright orange color only for the main action on each
+                  screen, such as "Continue" or "Confirm booking." Everything else used calmer greens and neutrals. Because
+                  of contrast, a hunter's eye lands on the next step immediately. If every button were orange, nothing would
+                  stand out and the user would have to read everything to find the way forward.
+               </li>
+               <li>
+                  <strong>Grouping prices with their choices.</strong> On the hunt selection screen, each option was a card
+                  with its name, details, and price grouped together inside one border. Grouping told users "this price
+                  belongs to this hunt" without any extra explanation. When prices float far away from the options they
+                  belong to, people make mistakes.
+               </li>
+               <li>
+                  <strong>Errors where the eyes already are.</strong> When the email address in my prototype was missing
+                  part of the address, the error message appeared in red directly under the email field, along with an error
+                  icon and a red border. Following Johnson's advice about peripheral vision, the message sits exactly where
+                  the user is already looking, and it uses an icon and wording, not just color, so it still works for people
+                  who do not see red well.
+               </li>
+               <li>
+                  <strong>Size for importance on the confirmation screen.</strong> The confirmation number and hunt date
+                  were the largest text on the final screen because they are what a customer needs to remember. Smaller
+                  supporting details sat below. Scale did the work of saying "this is the part that matters."
+               </li>
+            </ol>
+            <p>
+               A simple way to test this is to squint at a screen until the text blurs. Whatever still stands out is what
+               your users will notice first. If that is not the most important thing on the page, the hierarchy needs work.
+            </p>
+
+            <h3>Four UX Laws That Explain How People Behave</h3>
+            <p>
+               Jon Yablonski's <a href="https://lawsofux.com/">Laws of UX</a> collects principles from psychology that
+               explain why some designs feel easy and others feel like work (Yablonski, 2024). Four of them are especially
+               useful for thinking about perception and attention.
+            </p>
+
+            <h4>Jakob's Law: People Expect Familiar Patterns</h4>
+            <p>
+               Jakob's Law states that users spend most of their time on other sites, so they prefer your site to work the
+               same way as the sites they already know (Yablonski, 2024, Ch. 1). In my prototype, the back arrow sits in the top
+               left, the main button sits at the bottom, and the progress bar runs across the top, all places people expect
+               them from other apps. This is the same idea as Johnson's perceptual "frames" (Johnson, 2021, p. 3). Breaking
+               those conventions might look creative, but it forces users to relearn basics
+               instead of focusing on booking their hunt. Familiarity is not boring; it is a gift of attention back to the
+               user.
+            </p>
+
+            <h4>Fitts's Law: Make Important Targets Big and Close</h4>
+            <p>
+               Fitts's Law says that the time it takes to reach a target depends on how far away it is and how big it is
+               (Yablonski, 2024, Ch. 2). On a phone, that means important buttons should be large and within easy reach of the
+               thumb. My "Continue" buttons stretch nearly the full width of the screen and sit at the bottom, and the dates
+               in the calendar are large, round targets instead of tiny numbers. For a hunter booking from a truck with cold
+               hands, that difference is real.
+            </p>
+
+            <h4>Hick's Law: More Choices Means Slower Decisions</h4>
+            <p>
+               Hick's Law describes how the time it takes to make a decision increases with the number and complexity of
+               the choices (Yablonski, 2024, Ch. 3). This is why I split the booking into short steps: choose a hunt, then a date,
+               then the group size, then contact details. Each screen asks one question. If all of those choices appeared on
+               one long form, every decision would feel heavier. I also offered only three hunt options, each clearly
+               described, instead of a long menu of every possible variation.
+            </p>
+
+            <h4>Miller's Law: Respect the Limits of Working Memory</h4>
+            <p>
+               Miller's Law comes from George Miller's classic research suggesting that people can hold only about seven,
+               plus or minus two, items in working memory at once (<a href="https://doi.org/10.1037/h0043158">Miller,
+               1956</a>). Yablonski (2024, Ch. 4) points out that the real lesson is not the exact number seven, but the value of
+               organizing information into small, meaningful chunks. My review screen groups the booking into five clear
+               sections, hunt, date, group, contact, and extras, each with its own "Edit" link. The customer never has to
+               remember what they chose three screens ago, because the design remembers for them.
+            </p>
+
+            <h3>Bringing It Together: Empathy Plus Evidence</h3>
+            <p>
+               When I put these ideas side by side, I see a clear pattern. IDEO's empathy mindset helps me understand who
+               the user is and what they care about. ISO 9241-210, as Franz and Kauer-Franz (2024) present it, gives me a
+               disciplined process to turn that understanding
+               into requirements and test it. Johnson's perception research, visual hierarchy, and the four UX laws give me practical, research-based rules
+               for how people perceive and decide, so that my design decisions are not just guesses about taste.
+            </p>
+            <p>
+               I also want to be honest about a limit. Laws and principles describe people in general, but no single law
+               describes <em>my</em> users. A guideline like Miller's Law can tell me to chunk information, but only watching
+               real hunters use the booking flow can tell me which chunks make sense to them. That is exactly where the two
+               sources meet: the principles give me a strong starting point, and human-centered methods tell me whether I got
+               it right.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               Designing for people means accepting that the user is not a machine that will read every word and click
+               exactly where we expect. People scan, get distracted, rely on habits, and have limited time and memory.
+               Human-centered design, whether described through ISO's structured process or IDEO's empathetic mindset, asks
+               us to design around those realities instead of against them. Perception and visual hierarchy decide what
+               people notice, and Jakob's, Fitts's, Hick's, and Miller's laws explain how they behave once they notice it. The
+               result, when it works, is a design that feels obvious to the person using it, and that sense of "this just
+               makes sense" is the clearest sign that we designed for people.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Franz, B., &amp; Kauer-Franz, M. (2024). How to &ldquo;do&rdquo; usability and UX design. In <em>Usability and user experience design: The comprehensive guide to data-driven UX design</em> (pp. 81&ndash;88). Rheinwerk Publishing.</li>
+                    <li>Gordon, K. (2021, January 17). <em>Visual hierarchy in UX: Definition</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">https://www.nngroup.com/articles/visual-hierarchy-ux-definition/</a></li>
+                    <li>IDEO.org. (2015). <em>The field guide to human-centered design</em>. IDEO.org. <a href="https://www.designkit.org/resources/1.html">https://www.designkit.org/resources/1.html</a></li>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review, 63</em>(2), 81&ndash;97. <a href="https://doi.org/10.1037/h0043158">https://doi.org/10.1037/h0043158</a></li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/">https://lawsofux.com/</a></li>
+                </ol>
+            </footer>
+         </article>
 
          <!-- Module 2.2 Blog Post Starts here -->
 
