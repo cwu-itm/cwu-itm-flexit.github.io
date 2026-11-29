@@ -618,7 +618,7 @@
             <h4>Hick's Law: More Choices Means Slower Decisions</h4>
             <p>
                Hick's Law describes how the time it takes to make a decision increases with the number and complexity of
-               the choices (Yablonski, 2024, Ch. 3). This is why I split the booking into short steps: choose a hunt, then a date,
+               the choices (Yablonski, 2024, Ch. 4). This is why I split the booking into short steps: choose a hunt, then a date,
                then the group size, then contact details. Each screen asks one question. If all of those choices appeared on
                one long form, every decision would feel heavier. I also offered only three hunt options, each clearly
                described, instead of a long menu of every possible variation.
@@ -628,7 +628,7 @@
             <p>
                Miller's Law comes from George Miller's classic research suggesting that people can hold only about seven,
                plus or minus two, items in working memory at once (<a href="https://doi.org/10.1037/h0043158">Miller,
-               1956</a>). Yablonski (2024, Ch. 4) points out that the real lesson is not the exact number seven, but the value of
+               1956</a>). Yablonski (2024, Ch. 3) points out that the real lesson is not the exact number seven, but the value of
                organizing information into small, meaningful chunks. My review screen groups the booking into five clear
                sections, hunt, date, group, contact, and extras, each with its own "Edit" link. The customer never has to
                remember what they chose three screens ago, because the design remembers for them.
@@ -674,6 +674,209 @@
          </article>
 
          <!-- Module 2.2 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>The System Should Do the Remembering: Memory, Habits, and What Makes a Design Usable</h2>
+            </header>
+            <h3>"Ready to Merge"? Wait, What Did I Just Do?</h3>
+            <p>
+               Recently, I submitted the pull request for one of these blog posts. I clicked "Create pull request," and GitHub
+               showed me a page with a big green check mark, the words "Ready to merge," and a bright green "Merge pull
+               request" button. For a moment I honestly was not sure what had happened. Was I finished? Was I supposed to
+               click that green button next? It turns out the answer was no. The pull request was already submitted, and
+               merging is my instructor's job. But for a few seconds, a page that was trying to give me good news made me stop,
+               second-guess myself, and go ask for help.
+            </p>
+            <p>
+               Nothing on that page was broken. The problem was a mismatch between what I expected and what the screen told me.
+               My mental model said "submitting means I'm done," while the page's loudest element was inviting me to do
+               something else. That small moment is a good summary of this post: usability is not only about whether a system
+               works, but about how well it fits the way people remember, form habits, and take mental shortcuts.
+            </p>
+
+            <h3>Memory: The Bottleneck We Design Around</h3>
+            <p>
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes a point that changed how I look at screens:
+               our attention is limited and our memory is imperfect. Working memory, the "scratch pad" we use to hold what we
+               are doing right now, holds far less than people assume. Johnson notes that more recent research puts its
+               capacity closer to four items, plus or minus one, than to the famous seven (Johnson, 2021, p. 110). It is also
+               volatile: the moment our attention shifts, what we were holding can disappear.
+            </p>
+            <p>
+               The design lesson Johnson draws from this is simple and powerful: user interfaces should help people remember
+               essential information from one moment to the next, and should not require people to remember system status or
+               what they have done (Johnson, 2021, p. 113). He gives a great example: search results pages that do not show the
+               search terms the user just typed. As soon as results appear, attention moves to the results, and many people
+               genuinely cannot remember what they searched for a few seconds earlier (p. 115).
+            </p>
+
+            <h4>Recognition Is Easy; Recall Is Hard</h4>
+            <p>
+               The second principle from Johnson that I want to highlight is from Chapter 9: recognizing something is much
+               easier than recalling it from scratch. That is the idea behind every menu, button, and icon. Johnson summarizes
+               the main design rule behind graphical interfaces as "see and choose is easier than remember and type" (Johnson,
+               2021, p. 148). Passwords are the opposite case, and Johnson points out that because people cannot recall strong
+               passwords, they write them down or make them easy to guess (p. 152). A design that depends on recall pushes
+               people toward workarounds.
+            </p>
+            <figure>
+               <img src="images/review-screen-recognition.png" alt="Mobile booking review screen listing hunt, date, group, contact, and extras, each with an Edit link, above the total of $645" width="300">
+               <figcaption>
+                  Recognition over recall: the review screen shows every choice the customer made, so nothing has to be
+                  remembered from earlier steps. Screenshot of my own pheasant hunt booking prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               I applied this in the pheasant hunt booking prototype I built for this class. The final review screen lists
+               every choice the customer made, including hunt, date, group size, contact information, and extras, with an
+               "Edit" link beside each one. The customer recognizes their choices instead of trying to recall what they
+               picked three screens ago.
+            </p>
+
+            <h3>Mental Models and Habits</h3>
+            <p>
+               A mental model is the picture a person carries in their head of how a system works. Don Norman explains in
+               <em>The Design of Everyday Things</em> that users build these models from what they can see and experience,
+               which he calls the system image, and that when the system image is unclear, people form the wrong model and make
+               mistakes (Norman, 2013). He also describes two "gulfs" people must cross: the gulf of execution, figuring out
+               how to do what they want, and the gulf of evaluation, figuring out whether it worked (Norman, 2013). My GitHub
+               moment was a gulf of evaluation. I had acted, but the system did not make it obvious that I was done.
+            </p>
+            <p>
+               Johnson adds that people focus on their goals and pay little attention to their tools (Johnson, 2021, p. 125),
+               and that we prefer familiar, well-learned paths because they require little thought and protect our limited
+               short-term memory (p. 134). Habits are mental shortcuts. They are what let us drive home without thinking about
+               every turn. In software, they mean users act on what they expect to see, not always on what is actually there.
+               That is why a design that quietly changes the expected path, or puts a tempting button where people expect a
+               "done" message, creates confusion even when every individual element is technically correct.
+            </p>
+
+            <h3>Consistency and Feedback: Two Tools That Lower the Load</h3>
+            <p>
+               If memory is limited and habits are powerful, two design tools become essential: consistency and feedback.
+               Jakob Nielsen's widely used
+               <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">10 Usability Heuristics</a> list
+               "visibility of system status" first and "consistency and standards" fourth, and he also includes "recognition
+               rather than recall" (Nielsen, 2020).
+            </p>
+            <ul>
+               <li>
+                  <strong>Consistency</strong> means the same words, actions, and placements mean the same thing everywhere.
+                  Users should not have to wonder whether different words or actions mean the same thing (Nielsen, 2020).
+                  Consistency lets habits work for the user instead of against them.
+               </li>
+               <li>
+                  <strong>Feedback</strong> means the system tells people what is happening, quickly and clearly. Johnson
+                  ties this to the human action cycle of goal, execute, and evaluate, and recommends giving feedback and
+                  status information so users can see their progress (Johnson, 2021, pp. 135&ndash;138). Without feedback,
+                  users have to hold the system's state in their own working memory, which is exactly where it is least
+                  reliable.
+               </li>
+            </ul>
+            <figure>
+               <img src="images/party-size-feedback.png" alt="Mobile screen showing a hunter counter set to 3, a hunt total of $585, and a green confirmation message reading Updated: 3 hunters, total $585" width="300">
+               <figcaption>
+                  Immediate feedback: changing the group size updates the total right away and confirms the change, so the
+                  customer never has to do the math or wonder whether the tap worked. Screenshot of my own prototype (Roy
+                  Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               Inline error messages are another form of feedback. In my prototype, an email address missing its ending gets a
+               red outline, an error icon, and a plain-language message directly under the field. The user does not need to
+               remember a rule about email formats; the screen tells them exactly what to fix, right where they are already
+               looking.
+            </p>
+            <figure>
+               <img src="images/inline-error-feedback.png" alt="Mobile form with the email field outlined in red, an error icon, and the message Add the ending, like sam.rivera@gmail.com" width="300">
+               <figcaption>
+                  Feedback where the eyes already are: an inline error explains the problem and the fix without making the
+                  user remember any rules. Screenshot of my own prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+
+            <h3>When Poor Design Creates Unnecessary Cognitive Load</h3>
+            <p>
+               Cognitive load is the mental effort it takes to use something. Some of that effort is the real work of the task.
+               The rest is overhead created by the design. Here are examples, from course materials and my own experience, of
+               designs that add overhead people should never have to carry:
+            </p>
+            <ol>
+               <li>
+                  <strong>Search results that forget the search.</strong> Johnson's example of search pages that hide the
+                  terms the user typed forces people to hold those terms in working memory or retype them (Johnson, 2021,
+                  p. 115).
+               </li>
+               <li>
+                  <strong>Modes without feedback.</strong> Johnson explains that people often make mode errors, forgetting
+                  what mode a system is in, especially when the system gives poor feedback about it (Johnson, 2021, p. 114).
+               </li>
+               <li>
+                  <strong>The "Ready to merge" moment.</strong> In my own GitHub experience, the most prominent element after
+                  submitting a pull request was an action I was not supposed to take. A clearer "Submitted for review"
+                  message would have closed the gulf of evaluation immediately.
+               </li>
+               <li>
+                  <strong>Buttons that only work on the label.</strong> While testing my booking prototype, I found that
+                  some "Continue" buttons only responded when you tapped the word itself, not the rest of the orange button.
+                  The whole button looked clickable, so my mental model, and any user's, said "tap anywhere." The design
+                  broke that expectation, and users would have tapped, seen nothing happen, and wondered what was wrong.
+                  Once I fixed it, the behavior matched the appearance everywhere, which is exactly what consistency means.
+               </li>
+            </ol>
+
+            <h3>Tesler's Law: Complexity Has to Live Somewhere</h3>
+            <p>
+               Jon Yablonski's <em>Laws of UX</em> describes Tesler's Law, also known as the law of conservation of
+               complexity: for any system, there is a certain amount of complexity that cannot be reduced (Yablonski, 2024,
+               Ch. 9). The law traces back to Larry Tesler, a computer scientist at Xerox PARC in the mid-1980s. The key
+               question it raises is not whether complexity exists, but who has to deal with it: the people who design and
+               build the system, or the people who use it.
+            </p>
+            <figure>
+               <img src="images/teslers-law-deposit.png" alt="Diagram comparing Design A, where the customer must calculate the deposit and remember the balance and due date, with Design B, where the system calculates amounts, shows them on every step, sends reminders, and confirms payments" width="720">
+               <figcaption>
+                  Tesler's Law applied to a 50% deposit: the complexity of a two-part payment never disappears; the design
+                  decides who carries it. Diagram by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               I saw this clearly in my first blog post's example, when a hunting outfitter asked us to accept 50% deposits.
+               A two-part payment is complex no matter what. Someone has to calculate the deposit, track the balance, remember
+               when it is due, and confirm each payment. If the website simply says "pay 50%," all of that work lands on the
+               customer's limited working memory. If the system calculates both amounts, shows them on every step, and sends a
+               reminder before the balance is due, the same complexity is absorbed by the system. Tesler's Law does not let us
+               delete the complexity, but it does let us choose where it lives, and the usable choice is almost always to move
+               it off the user.
+            </p>
+            <p>
+               Yablonski's chapter on applying psychological principles in design makes a related point: teams get the most
+               out of these laws when they turn them into shared design principles and keep them visible during design
+               reviews, rather than relying on personal taste (Yablonski, 2024, Ch. 11). If I were writing one principle for
+               my own team based on this post, it would be: <strong>"The system does the remembering."</strong>
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               A usable system respects the limits of the people using it. Working memory is small and fragile, so good designs
+               keep important information on the screen and let people recognize instead of recall. People run on habits and
+               mental models, so good designs stay consistent and match expectations. People need to know whether their
+               actions worked, so good designs give clear, immediate feedback. And because some complexity can never be
+               removed, Tesler's Law reminds us to make a deliberate choice about who carries it. When the system does the
+               remembering, the calculating, and the confirming, people can focus on what they actually came to do, whether
+               that is booking a hunt or submitting a pull request without second-guessing a green button.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Nielsen, J. (2020, November 15). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">https://www.nngroup.com/articles/ten-usability-heuristics/</a></li>
+                    <li>Norman, D. A. (2013). <em>The design of everyday things</em> (Rev. and expanded ed.). Basic Books.</li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/teslers-law/">https://lawsofux.com/teslers-law/</a></li>
+                </ol>
+                <p>Image credits: All screenshots and the Tesler's Law diagram were created by Roy Baker (2026) from his own booking prototype and are used with permission.</p>
+            </footer>
+         </article>
 
          <!-- Module 2.3 Blog Post Starts here -->
 
