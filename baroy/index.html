@@ -222,10 +222,661 @@
          </article>
 
          <!-- Module 1.2 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>Websites Don't Launch, They Live: Why Life Cycle Thinking Matters</h2>
+            </header>
+            <h3>The Myth of "Done"</h3>
+            <p>
+               In my last post, I wrote about a hunting outfitter's website where a "simple" switch to 50% deposits broke the
+               payment page. That story had a second lesson that I did not fully appreciate until later. When we first built
+               the site, we treated launch day as the finish line. The pages were up, the booking form worked, and in our
+               minds the project was done. But the site kept living after launch. The client changed prices, added hunts,
+               switched to deposits, and asked for new features every season. Each of those changes was a new piece of
+               development happening on a system we had stopped thinking about as a whole.
+            </p>
+            <p>
+               That is the core idea behind life cycle thinking. A system is not something you build once. It is something
+               that is conceived, developed, used, supported, changed, and eventually retired. How we plan for that full
+               journey shapes how well the system holds up over time.
+            </p>
+
+            <h3>What Is the Systems Development Life Cycle?</h3>
+            <p>
+               The systems development life cycle (SDLC) is the path a system follows from the first idea to the day it is
+               shut down. It describes not just how a system gets built, but everything that happens to it during its life:
+               defining needs, designing, building, testing, deploying, operating, maintaining, and retiring. The
+               international standard for system life cycle processes, ISO/IEC/IEEE 15288, describes a common framework of
+               processes that apply across that whole span, from concept through retirement (ISO/IEC/IEEE, 2023).
+            </p>
+            <p>
+               Holt (2023) makes a useful distinction between a <em>life cycle</em> and a <em>life cycle model</em>. The life
+               cycle is the set of stages a system passes through, such as concept, development, production, utilization,
+               support, and retirement. The life cycle model describes how a project actually moves through those stages:
+               in what order, how often, and with how much overlap. Two teams can agree on the same stages and still run
+               their projects completely differently because they chose different models. Holt groups these models into
+               three broad types: linear, iterative, and incremental (Holt, 2023).
+            </p>
+            <p>
+               I find it helpful to think of the life cycle as the map and the model as the route. The map shows every place
+               the system will go. The route is the decision about how to travel it.
+            </p>
+
+            <h3>Linear Models: One Pass, In Order</h3>
+            <p>
+               A linear model moves through the stages one at a time, in sequence. Each stage is completed and signed off
+               before the next begins. The best-known example is the waterfall model, often traced back to Winston Royce's
+               1970 paper on managing large software projects (Royce, 1970).
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> Requirements are gathered up front, design is completed before building
+               begins, and testing happens near the end. Each stage produces documents that feed the next.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Linear models are easy to plan, schedule, and explain. Everyone knows what stage
+               the project is in, and progress is easy to measure. They work well when requirements are clear, stable, and
+               unlikely to change, such as when a system must meet a fixed regulation or contract.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Linear models assume we can know everything at the start, and that is rarely true.
+               Problems found late are expensive to fix because the work they depend on is already finished. The customer
+               may not see a working system until near the end, which means misunderstandings stay hidden for a long time.
+               Interestingly, Royce himself warned about this. His paper described the sequential approach and then pointed
+               out that it was risky, recommending feedback between stages and building a preliminary version first
+               (Royce, 1970). The "pure waterfall" many people criticize today is partly a misreading of the paper that made
+               it famous.
+            </p>
+
+            <h3>Iterative Models: Repeat and Refine</h3>
+            <p>
+               An iterative model moves through the life cycle stages in repeated cycles. Each cycle produces a better version
+               of the system, informed by what was learned in the previous cycle. Barry Boehm's spiral model is a classic
+               example. In the spiral, each loop includes setting objectives, identifying and reducing the biggest risks,
+               developing and testing, and planning the next loop (Boehm, 1988).
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> The whole system is revisited again and again. Early versions may be
+               rough prototypes, and later versions become more complete. Feedback drives the next cycle.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Iterative models handle uncertainty well. When requirements are unclear or likely
+               to change, each cycle gives the team and the customer a chance to learn and adjust. Boehm (1988) argued that
+               organizing each cycle around risk means the most dangerous unknowns get tackled first, while they are still
+               cheap to address.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Iterative projects can be harder to schedule and budget, because the number of
+               cycles is not always known in advance. Without discipline, the project can drift, with each loop adding
+               polish but never reaching a clear finish. Iteration also requires steady customer involvement, which not
+               every client can give.
+            </p>
+
+            <h3>Incremental Models: Deliver in Pieces</h3>
+            <p>
+               An incremental model builds and delivers the system in parts. Each increment adds a usable piece of
+               functionality to what was delivered before. Instead of one big release at the end, the customer receives
+               working value early and often.
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> The overall requirements and architecture are planned up front, but the
+               system is split into deliverable chunks. Each increment may itself follow a short linear sequence.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Users get something useful sooner, which builds trust and produces real feedback.
+               Risk is spread across smaller releases rather than concentrated in one launch. If the budget runs short, the
+               most important features are usually already delivered.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Incremental delivery only works if the architecture is solid from the start.
+               Every new piece has to fit with the pieces already in use, and poor planning leads to integration problems,
+               duplicated work, or a system that feels bolted together. Holt (2023) emphasizes that interfaces between
+               parts of a system are where many problems arise, and incremental models create more of those interfaces
+               over time.
+            </p>
+            <p>
+               In practice, most modern teams blend the last two approaches. Agile methods, for example, are both iterative
+               and incremental: they deliver small pieces of working software and refine them in repeated cycles. The
+               categories are less like boxes and more like ingredients that teams combine.
+            </p>
+
+            <h3>Comparing the Models at a Glance</h3>
+            <ul>
+               <li><strong>Linear:</strong> Best when requirements are stable and well understood. Biggest risk: late
+                  discovery of problems.</li>
+               <li><strong>Iterative:</strong> Best when requirements are uncertain or the technology is new. Biggest risk:
+                  drifting schedules and budgets.</li>
+               <li><strong>Incremental:</strong> Best when users need value early and the architecture is clear. Biggest
+                  risk: pieces that do not fit together.</li>
+            </ul>
+
+            <h3>Looking Back at the Outfitter Website</h3>
+            <p>
+               When I look at our outfitter project through this lens, I can see that we planned it as a linear project but
+               lived it as an incremental one. We gathered requirements, designed the pages, built them, tested them, and
+               launched. Then the real system kept growing in increments: new hunts, new pricing, the deposit option, and
+               seasonal updates. The problem was not that the project became incremental. That was natural and healthy. The
+               problem was that we never planned for it. We had no architecture designed to absorb change, no record of how
+               the parts connected, and no process for testing the whole booking journey after each update.
+            </p>
+            <p>
+               If I were starting that project today, I would choose an approach that matches reality. I would plan the core
+               architecture up front, including the website, form, pricing rules, and payment connection, and then deliver
+               and refine features in small increments with a full end-to-end test after each one. The deposit change would
+               have been just another planned increment instead of an emergency.
+            </p>
+
+            <h3>Why Life Cycle Thinking Matters for Digital Systems</h3>
+            <p>
+               Thinking in terms of the full life cycle changes how we design, sustain, and evolve digital systems in at
+               least three ways.
+            </p>
+            <ol>
+               <li>
+                  <strong>Design:</strong> When we know a system will be maintained and changed for years, we design it
+                  differently. We document how the parts connect, choose tools the client can support, and avoid shortcuts
+                  that only make sense if nothing will ever change. Holt (2023) presents the life cycle as something to be
+                  modeled and planned deliberately, not something that just happens to a project.
+               </li>
+               <li>
+                  <strong>Sustainability:</strong> Most of a digital system's life is spent in operation and support, not in
+                  development. Hosting renewals, security patches, plugin updates, payment provider changes, and staff
+                  turnover all happen after launch. ISO/IEC/IEEE 15288 treats operation, maintenance, and disposal as full
+                  life cycle processes alongside development (ISO/IEC/IEEE, 2023). A plan that ignores them leaves the
+                  client with a system that slowly falls apart.
+               </li>
+               <li>
+                  <strong>Evolution:</strong> Digital systems are under constant pressure to change. Customer expectations
+                  shift, platforms update, and business models evolve. Choosing an iterative or incremental model, and
+                  building in regular feedback, gives a system a way to grow without breaking. As Boehm (1988) showed, a
+                  process that expects change and confronts risk early is far more resilient than one that assumes the
+                  first plan was right.
+               </li>
+            </ol>
+            <p>
+               There is also a final stage that is easy to forget: retirement. Every website, app, and database will someday
+               be replaced. Planning for that, including how data will be exported, how customers will be redirected, and
+               how old accounts will be closed, protects the business and its customers when the time comes.
+            </p>
+            <p>
+               For anyone who wants to lead IT work, this may be the most practical lesson of all. A budget, a staffing
+               plan, or a vendor contract that covers only the build is really covering a small slice of the system's life.
+               Life cycle thinking pushes us to ask harder questions at the start: Who will support this in three years?
+               What will it cost to keep running? How will we know when it is time to replace it? Those questions are much
+               easier to answer before launch than after something breaks.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               The biggest shift for me has been letting go of the idea that a project is "done" at launch. Launch is just
+               one point on the life cycle. Linear, iterative, and incremental models each offer a different way to travel
+               that life cycle, and none of them is right for every project. Linear models bring clarity when the path is
+               known. Iterative models help us learn when the path is uncertain. Incremental models deliver value while the
+               path is still being built. The real skill is matching the model to the situation and remembering that the
+               system will keep living, and changing, long after the first version goes live.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Boehm, B. W. (1988). A spiral model of software development and enhancement. <em>Computer, 21</em>(5), 61&ndash;72. <a href="https://doi.org/10.1109/2.59">https://doi.org/10.1109/2.59</a></li>
+                    <li>Holt, J. (2023). <em>Systems engineering demystified: Apply modern, model-based systems engineering techniques to build complex systems</em> (2nd ed.). Packt Publishing.</li>
+                    <li>ISO/IEC/IEEE. (2023). <em>Systems and software engineering &mdash; System life cycle processes</em> (ISO/IEC/IEEE Standard No. 15288:2023). International Organization for Standardization.</li>
+                    <li>Royce, W. W. (1970). Managing the development of large software systems. In <em>Proceedings of IEEE WESCON</em> (pp. 1&ndash;9). IEEE.</li>
+                </ol>
+            </footer>
+         </article>
 
          <!-- Module 2.1 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>Designing for People: Perception, Attention, and Empathy in Human-Centered Design</h2>
+            </header>
+            <h3>Who Is This Actually For?</h3>
+            <p>
+               In my last two posts, I wrote about a hunting outfitter's booking website: how a deposit change broke the
+               payment page, and how the site kept living and changing long after launch. Both lessons were about the
+               system. This post is about the people using it. Later in this course, I redesigned that booking journey as a
+               mobile prototype, and the most useful question I asked during the whole project was not "How do I build
+               this?" It was "What is the hunter on the other end of this screen actually seeing, thinking, and trying to
+               do?"
+            </p>
+            <p>
+               That question is the heart of designing for people. A system can be technically correct and still fail if
+               the people using it cannot see what matters, cannot decide what to do next, or do not trust it. Designing for
+               people means starting with human perception, attention, and needs, and letting those shape every decision
+               that follows.
+            </p>
+
+            <h3>What Is Human-Centered Design?</h3>
+            <p>
+               Human-centered design (HCD) is an approach that puts the people who will use a product at the center of how
+               it is planned, built, and tested. Instead of designing around what the technology can do or what the
+               business wants to sell, HCD starts by understanding real users, their goals, their limits, and the
+               situations they are in, and then designs to fit them. Two of the most influential descriptions of HCD come
+               from very different places: an international standard and a design studio's field guide.
+            </p>
+
+            <h3>Two Perspectives: ISO 9241-210 and IDEO's Field Guide</h3>
+            <h4>ISO 9241-210: Human-Centered Design as a Disciplined Process</h4>
+            <p>
+               <a href="https://www.iso.org/standard/77520.html">ISO 9241-210</a>, officially titled "Ergonomics of
+               human-system interaction, Part 210: Human-centred design for interactive systems," is one of the oldest and
+               most widely used approaches in the usability world. Franz and Kauer-Franz (2024) note that it was first
+               published in 1999 and that its basic idea has stayed the same for more than 20 years: place users, with their
+               needs and requirements, at the center of development (p. 82). The standard expects design to be based on a
+               real understanding of users, tasks, and the working environment, and it makes clear that research done at a
+               desk is not enough. Users have to be directly involved, their feedback has to be collected, and the design
+               has to be revised based on what they say (Franz &amp; Kauer-Franz, 2024, p. 82).
+            </p>
+            <p>
+               The standard turns that idea into a repeatable process of six steps: plan the human-centered design process,
+               understand and specify the context of use, specify the user requirements, produce design solutions, evaluate
+               the design against the requirements, and finish when the design solutions meet the user requirements, iterating
+               wherever needed (Franz &amp; Kauer-Franz, 2024, p. 83). It also calls for an interdisciplinary team, drawing on
+               strategic, development, marketing, design, and expert perspectives (pp. 82&ndash;83). One line from the reading
+               stuck with me: a project only truly counts as human-centered if the users' perspective is brought in regularly
+               and actively; that part is not optional, it is a duty (p. 83).
+            </p>
+            <p>
+               What stands out to me about ISO 9241-210 is its tone. It treats human-centered design as something that can be
+               planned, documented, and checked. User requirements should be auditable, so everyone can tell whether a
+               requirement has been met (Franz &amp; Kauer-Franz, 2024, p. 86), and designs should be evaluated with real
+               users, because expert reviews alone usually cannot tell you whether people will accept a solution or whether it
+               fits their tasks (p. 87). The process can also plug into either a waterfall or an agile project (p. 82), which
+               connects naturally to the life cycle models from my last post.
+            </p>
+
+            <h4>IDEO's Field Guide: Human-Centered Design as a Mindset</h4>
+            <p>
+               <a href="https://www.designkit.org/resources/1.html">The Field Guide to Human-Centered Design</a> from
+               IDEO.org takes a very different approach. It begins with the belief that the people who face a problem every
+               day are the ones who hold the key to its answer, and it invites designers to work with communities, understand
+               people deeply, generate many ideas, and create solutions rooted in real needs (IDEO.org, 2015, p. 9). The guide
+               organizes the work into three phases, inspiration, ideation, and implementation (p. 11), and aims for solutions
+               that are desirable to people, feasible to build, and viable to sustain (p. 13).
+            </p>
+            <p>
+               Just as important as the process are the seven mindsets behind it: empathy, optimism, iteration, creative
+               confidence, making, embracing ambiguity, and learning from failure (IDEO.org, 2015, p. 10). The guide describes
+               empathy as the capacity to step into other people's shoes and understand their lives (p. 22), and it treats
+               iteration as essential because designers rarely get it right the first time (p. 25).
+            </p>
+
+            <h4>Comparing the Two</h4>
+            <p>
+               At first glance, these two sources look like opposites. ISO reads like an engineering specification. IDEO
+               reads like an invitation to go out and listen. But I see them as two halves of the same practice:
+            </p>
+            <ul>
+               <li><strong>Shared core:</strong> Both put users at the center, both insist on involving real people, and both
+                  treat design as iterative rather than one-and-done.</li>
+               <li><strong>Different emphasis:</strong> ISO focuses on <em>process and evidence</em>: requirements,
+                  evaluation, and accountability. IDEO focuses on <em>empathy and exploration</em>: curiosity, prototyping,
+                  and comfort with not knowing the answer yet.</li>
+               <li><strong>Different audiences:</strong> ISO speaks to the project manager who has to justify decisions.
+                  IDEO speaks to the designer in the field trying to understand someone's life.</li>
+            </ul>
+            <p>
+               As someone working toward IT leadership, I find that I need both. Empathy without structure produces great
+               insights that never get built. Structure without empathy produces well-documented systems that nobody
+               enjoys using. IDEO tells me <em>why</em> to talk to the hunter booking a trip. ISO tells me <em>how</em> to
+               make sure what I learned actually shows up in the final product and gets tested.
+            </p>
+
+            <h3>Perception and Visual Hierarchy: What People Actually See</h3>
+            <p>
+               Empathy matters, but people also share some very human limits in how they see and process information.
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes this point from the very first chapter: our
+               perception is biased by our past experience, our current context, and our goals (Johnson, 2021, p. 1). When
+               experienced web users visit a new site, they expect to find familiar parts, like a site name, navigation, and a
+               checkout step with payment, and they often act on what they expect to see rather than what is actually on the
+               screen (p. 3). That is why Johnson recommends placing controls and information in consistent locations
+               (p. 11). Designing for people means designing for those limits.
+            </p>
+            <p>
+               Johnson also explains that our vision is built to find structure. The Gestalt principles of Proximity and
+               Similarity mean that items placed close together, or that look alike, are seen as belonging together
+               (Johnson, 2021, pp. 15&ndash;19). Information that is structured and brief is faster to scan than the same
+               information written as a block of text (pp. 31&ndash;32). Our eyes respond to contrast and edges more than to
+               absolute color (p. 43), color should never be the only way meaning is shown (p. 54), and because peripheral
+               vision is poor, important messages like errors belong right where the user is already looking (p. 66).
+            </p>
+            <p>
+               One of the most important tools for working with these limits is visual hierarchy, the way a design signals
+               what is most important and where to look first.
+            </p>
+            <p>
+               Kelley Gordon of the Nielsen Norman Group explains that visual hierarchy is created mainly through color
+               and contrast, scale, and grouping (Gordon, 2021), which lines up closely with what Johnson describes about
+               contrast and the Gestalt principles. Elements that contrast with their surroundings draw the eye
+               first, larger elements attract more attention, and proximity, white space, and borders tell people which
+               items belong together (Gordon, 2021). Her article,
+               <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">Visual Hierarchy in UX:
+               Definition</a>, is a good, short read on this.
+            </p>
+            <p>
+               I used these ideas directly in my booking prototype. Here are four examples of how perception and visual
+               hierarchy affect usability:
+            </p>
+            <ol>
+               <li>
+                  <strong>One loud button per screen.</strong> I used a bright orange color only for the main action on each
+                  screen, such as "Continue" or "Confirm booking." Everything else used calmer greens and neutrals. Because
+                  of contrast, a hunter's eye lands on the next step immediately. If every button were orange, nothing would
+                  stand out and the user would have to read everything to find the way forward.
+               </li>
+               <li>
+                  <strong>Grouping prices with their choices.</strong> On the hunt selection screen, each option was a card
+                  with its name, details, and price grouped together inside one border. Grouping told users "this price
+                  belongs to this hunt" without any extra explanation. When prices float far away from the options they
+                  belong to, people make mistakes.
+               </li>
+               <li>
+                  <strong>Errors where the eyes already are.</strong> When the email address in my prototype was missing
+                  part of the address, the error message appeared in red directly under the email field, along with an error
+                  icon and a red border. Following Johnson's advice about peripheral vision, the message sits exactly where
+                  the user is already looking, and it uses an icon and wording, not just color, so it still works for people
+                  who do not see red well.
+               </li>
+               <li>
+                  <strong>Size for importance on the confirmation screen.</strong> The confirmation number and hunt date
+                  were the largest text on the final screen because they are what a customer needs to remember. Smaller
+                  supporting details sat below. Scale did the work of saying "this is the part that matters."
+               </li>
+            </ol>
+            <p>
+               A simple way to test this is to squint at a screen until the text blurs. Whatever still stands out is what
+               your users will notice first. If that is not the most important thing on the page, the hierarchy needs work.
+            </p>
+
+            <h3>Four UX Laws That Explain How People Behave</h3>
+            <p>
+               Jon Yablonski's <a href="https://lawsofux.com/">Laws of UX</a> collects principles from psychology that
+               explain why some designs feel easy and others feel like work (Yablonski, 2024). Four of them are especially
+               useful for thinking about perception and attention.
+            </p>
+
+            <h4>Jakob's Law: People Expect Familiar Patterns</h4>
+            <p>
+               Jakob's Law states that users spend most of their time on other sites, so they prefer your site to work the
+               same way as the sites they already know (Yablonski, 2024, Ch. 1). In my prototype, the back arrow sits in the top
+               left, the main button sits at the bottom, and the progress bar runs across the top, all places people expect
+               them from other apps. This is the same idea as Johnson's perceptual "frames" (Johnson, 2021, p. 3). Breaking
+               those conventions might look creative, but it forces users to relearn basics
+               instead of focusing on booking their hunt. Familiarity is not boring; it is a gift of attention back to the
+               user.
+            </p>
+
+            <h4>Fitts's Law: Make Important Targets Big and Close</h4>
+            <p>
+               Fitts's Law says that the time it takes to reach a target depends on how far away it is and how big it is
+               (Yablonski, 2024, Ch. 2). On a phone, that means important buttons should be large and within easy reach of the
+               thumb. My "Continue" buttons stretch nearly the full width of the screen and sit at the bottom, and the dates
+               in the calendar are large, round targets instead of tiny numbers. For a hunter booking from a truck with cold
+               hands, that difference is real.
+            </p>
+
+            <h4>Hick's Law: More Choices Means Slower Decisions</h4>
+            <p>
+               Hick's Law describes how the time it takes to make a decision increases with the number and complexity of
+               the choices (Yablonski, 2024, Ch. 4). This is why I split the booking into short steps: choose a hunt, then a date,
+               then the group size, then contact details. Each screen asks one question. If all of those choices appeared on
+               one long form, every decision would feel heavier. I also offered only three hunt options, each clearly
+               described, instead of a long menu of every possible variation.
+            </p>
+
+            <h4>Miller's Law: Respect the Limits of Working Memory</h4>
+            <p>
+               Miller's Law comes from George Miller's classic research suggesting that people can hold only about seven,
+               plus or minus two, items in working memory at once (<a href="https://doi.org/10.1037/h0043158">Miller,
+               1956</a>). Yablonski (2024, Ch. 3) points out that the real lesson is not the exact number seven, but the value of
+               organizing information into small, meaningful chunks. My review screen groups the booking into five clear
+               sections, hunt, date, group, contact, and extras, each with its own "Edit" link. The customer never has to
+               remember what they chose three screens ago, because the design remembers for them.
+            </p>
+
+            <h3>Bringing It Together: Empathy Plus Evidence</h3>
+            <p>
+               When I put these ideas side by side, I see a clear pattern. IDEO's empathy mindset helps me understand who
+               the user is and what they care about. ISO 9241-210, as Franz and Kauer-Franz (2024) present it, gives me a
+               disciplined process to turn that understanding
+               into requirements and test it. Johnson's perception research, visual hierarchy, and the four UX laws give me practical, research-based rules
+               for how people perceive and decide, so that my design decisions are not just guesses about taste.
+            </p>
+            <p>
+               I also want to be honest about a limit. Laws and principles describe people in general, but no single law
+               describes <em>my</em> users. A guideline like Miller's Law can tell me to chunk information, but only watching
+               real hunters use the booking flow can tell me which chunks make sense to them. That is exactly where the two
+               sources meet: the principles give me a strong starting point, and human-centered methods tell me whether I got
+               it right.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               Designing for people means accepting that the user is not a machine that will read every word and click
+               exactly where we expect. People scan, get distracted, rely on habits, and have limited time and memory.
+               Human-centered design, whether described through ISO's structured process or IDEO's empathetic mindset, asks
+               us to design around those realities instead of against them. Perception and visual hierarchy decide what
+               people notice, and Jakob's, Fitts's, Hick's, and Miller's laws explain how they behave once they notice it. The
+               result, when it works, is a design that feels obvious to the person using it, and that sense of "this just
+               makes sense" is the clearest sign that we designed for people.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Franz, B., &amp; Kauer-Franz, M. (2024). How to &ldquo;do&rdquo; usability and UX design. In <em>Usability and user experience design: The comprehensive guide to data-driven UX design</em> (pp. 81&ndash;88). Rheinwerk Publishing.</li>
+                    <li>Gordon, K. (2021, January 17). <em>Visual hierarchy in UX: Definition</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">https://www.nngroup.com/articles/visual-hierarchy-ux-definition/</a></li>
+                    <li>IDEO.org. (2015). <em>The field guide to human-centered design</em>. IDEO.org. <a href="https://www.designkit.org/resources/1.html">https://www.designkit.org/resources/1.html</a></li>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review, 63</em>(2), 81&ndash;97. <a href="https://doi.org/10.1037/h0043158">https://doi.org/10.1037/h0043158</a></li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/">https://lawsofux.com/</a></li>
+                </ol>
+            </footer>
+         </article>
 
          <!-- Module 2.2 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>The System Should Do the Remembering: Memory, Habits, and What Makes a Design Usable</h2>
+            </header>
+            <h3>"Ready to Merge"? Wait, What Did I Just Do?</h3>
+            <p>
+               Recently, I submitted the pull request for one of these blog posts. I clicked "Create pull request," and GitHub
+               showed me a page with a big green check mark, the words "Ready to merge," and a bright green "Merge pull
+               request" button. For a moment I honestly was not sure what had happened. Was I finished? Was I supposed to
+               click that green button next? It turns out the answer was no. The pull request was already submitted, and
+               merging is my instructor's job. But for a few seconds, a page that was trying to give me good news made me stop,
+               second-guess myself, and go ask for help.
+            </p>
+            <p>
+               Nothing on that page was broken. The problem was a mismatch between what I expected and what the screen told me.
+               My mental model said "submitting means I'm done," while the page's loudest element was inviting me to do
+               something else. That small moment is a good summary of this post: usability is not only about whether a system
+               works, but about how well it fits the way people remember, form habits, and take mental shortcuts.
+            </p>
+
+            <h3>Memory: The Bottleneck We Design Around</h3>
+            <p>
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes a point that changed how I look at screens:
+               our attention is limited and our memory is imperfect. Working memory, the "scratch pad" we use to hold what we
+               are doing right now, holds far less than people assume. Johnson notes that more recent research puts its
+               capacity closer to four items, plus or minus one, than to the famous seven (Johnson, 2021, p. 110). It is also
+               volatile: the moment our attention shifts, what we were holding can disappear.
+            </p>
+            <p>
+               The design lesson Johnson draws from this is simple and powerful: user interfaces should help people remember
+               essential information from one moment to the next, and should not require people to remember system status or
+               what they have done (Johnson, 2021, p. 113). He gives a great example: search results pages that do not show the
+               search terms the user just typed. As soon as results appear, attention moves to the results, and many people
+               genuinely cannot remember what they searched for a few seconds earlier (p. 115).
+            </p>
+
+            <h4>Recognition Is Easy; Recall Is Hard</h4>
+            <p>
+               The second principle from Johnson that I want to highlight is from Chapter 9: recognizing something is much
+               easier than recalling it from scratch. That is the idea behind every menu, button, and icon. Johnson summarizes
+               the main design rule behind graphical interfaces as "see and choose is easier than remember and type" (Johnson,
+               2021, p. 148). Passwords are the opposite case, and Johnson points out that because people cannot recall strong
+               passwords, they write them down or make them easy to guess (p. 152). A design that depends on recall pushes
+               people toward workarounds.
+            </p>
+            <figure>
+               <img src="images/review-screen-recognition.png" alt="Mobile booking review screen listing hunt, date, group, contact, and extras, each with an Edit link, above the total of $645" width="300">
+               <figcaption>
+                  Recognition over recall: the review screen shows every choice the customer made, so nothing has to be
+                  remembered from earlier steps. Screenshot of my own pheasant hunt booking prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               I applied this in the pheasant hunt booking prototype I built for this class. The final review screen lists
+               every choice the customer made, including hunt, date, group size, contact information, and extras, with an
+               "Edit" link beside each one. The customer recognizes their choices instead of trying to recall what they
+               picked three screens ago.
+            </p>
+
+            <h3>Mental Models and Habits</h3>
+            <p>
+               A mental model is the picture a person carries in their head of how a system works. Don Norman explains in
+               <em>The Design of Everyday Things</em> that users build these models from what they can see and experience,
+               which he calls the system image, and that when the system image is unclear, people form the wrong model and make
+               mistakes (Norman, 2013). He also describes two "gulfs" people must cross: the gulf of execution, figuring out
+               how to do what they want, and the gulf of evaluation, figuring out whether it worked (Norman, 2013). My GitHub
+               moment was a gulf of evaluation. I had acted, but the system did not make it obvious that I was done.
+            </p>
+            <p>
+               Johnson adds that people focus on their goals and pay little attention to their tools (Johnson, 2021, p. 125),
+               and that we prefer familiar, well-learned paths because they require little thought and protect our limited
+               short-term memory (p. 134). Habits are mental shortcuts. They are what let us drive home without thinking about
+               every turn. In software, they mean users act on what they expect to see, not always on what is actually there.
+               That is why a design that quietly changes the expected path, or puts a tempting button where people expect a
+               "done" message, creates confusion even when every individual element is technically correct.
+            </p>
+
+            <h3>Consistency and Feedback: Two Tools That Lower the Load</h3>
+            <p>
+               If memory is limited and habits are powerful, two design tools become essential: consistency and feedback.
+               Jakob Nielsen's widely used
+               <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">10 Usability Heuristics</a> list
+               "visibility of system status" first and "consistency and standards" fourth, and he also includes "recognition
+               rather than recall" (Nielsen, 2020).
+            </p>
+            <ul>
+               <li>
+                  <strong>Consistency</strong> means the same words, actions, and placements mean the same thing everywhere.
+                  Users should not have to wonder whether different words or actions mean the same thing (Nielsen, 2020).
+                  Consistency lets habits work for the user instead of against them.
+               </li>
+               <li>
+                  <strong>Feedback</strong> means the system tells people what is happening, quickly and clearly. Johnson
+                  ties this to the human action cycle of goal, execute, and evaluate, and recommends giving feedback and
+                  status information so users can see their progress (Johnson, 2021, pp. 135&ndash;138). Without feedback,
+                  users have to hold the system's state in their own working memory, which is exactly where it is least
+                  reliable.
+               </li>
+            </ul>
+            <figure>
+               <img src="images/party-size-feedback.png" alt="Mobile screen showing a hunter counter set to 3, a hunt total of $585, and a green confirmation message reading Updated: 3 hunters, total $585" width="300">
+               <figcaption>
+                  Immediate feedback: changing the group size updates the total right away and confirms the change, so the
+                  customer never has to do the math or wonder whether the tap worked. Screenshot of my own prototype (Roy
+                  Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               Inline error messages are another form of feedback. In my prototype, an email address missing its ending gets a
+               red outline, an error icon, and a plain-language message directly under the field. The user does not need to
+               remember a rule about email formats; the screen tells them exactly what to fix, right where they are already
+               looking.
+            </p>
+            <figure>
+               <img src="images/inline-error-feedback.png" alt="Mobile form with the email field outlined in red, an error icon, and the message Add the ending, like sam.rivera@gmail.com" width="300">
+               <figcaption>
+                  Feedback where the eyes already are: an inline error explains the problem and the fix without making the
+                  user remember any rules. Screenshot of my own prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+
+            <h3>When Poor Design Creates Unnecessary Cognitive Load</h3>
+            <p>
+               Cognitive load is the mental effort it takes to use something. Some of that effort is the real work of the task.
+               The rest is overhead created by the design. Here are examples, from course materials and my own experience, of
+               designs that add overhead people should never have to carry:
+            </p>
+            <ol>
+               <li>
+                  <strong>Search results that forget the search.</strong> Johnson's example of search pages that hide the
+                  terms the user typed forces people to hold those terms in working memory or retype them (Johnson, 2021,
+                  p. 115).
+               </li>
+               <li>
+                  <strong>Modes without feedback.</strong> Johnson explains that people often make mode errors, forgetting
+                  what mode a system is in, especially when the system gives poor feedback about it (Johnson, 2021, p. 114).
+               </li>
+               <li>
+                  <strong>The "Ready to merge" moment.</strong> In my own GitHub experience, the most prominent element after
+                  submitting a pull request was an action I was not supposed to take. A clearer "Submitted for review"
+                  message would have closed the gulf of evaluation immediately.
+               </li>
+               <li>
+                  <strong>Buttons that only work on the label.</strong> While testing my booking prototype, I found that
+                  some "Continue" buttons only responded when you tapped the word itself, not the rest of the orange button.
+                  The whole button looked clickable, so my mental model, and any user's, said "tap anywhere." The design
+                  broke that expectation, and users would have tapped, seen nothing happen, and wondered what was wrong.
+                  Once I fixed it, the behavior matched the appearance everywhere, which is exactly what consistency means.
+               </li>
+            </ol>
+
+            <h3>Tesler's Law: Complexity Has to Live Somewhere</h3>
+            <p>
+               Jon Yablonski's <em>Laws of UX</em> describes Tesler's Law, also known as the law of conservation of
+               complexity: for any system, there is a certain amount of complexity that cannot be reduced (Yablonski, 2024,
+               Ch. 9). The law traces back to Larry Tesler, a computer scientist at Xerox PARC in the mid-1980s. The key
+               question it raises is not whether complexity exists, but who has to deal with it: the people who design and
+               build the system, or the people who use it.
+            </p>
+            <figure>
+               <img src="images/teslers-law-deposit.png" alt="Diagram comparing Design A, where the customer must calculate the deposit and remember the balance and due date, with Design B, where the system calculates amounts, shows them on every step, sends reminders, and confirms payments" width="720">
+               <figcaption>
+                  Tesler's Law applied to a 50% deposit: the complexity of a two-part payment never disappears; the design
+                  decides who carries it. Diagram by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               I saw this clearly in my first blog post's example, when a hunting outfitter asked us to accept 50% deposits.
+               A two-part payment is complex no matter what. Someone has to calculate the deposit, track the balance, remember
+               when it is due, and confirm each payment. If the website simply says "pay 50%," all of that work lands on the
+               customer's limited working memory. If the system calculates both amounts, shows them on every step, and sends a
+               reminder before the balance is due, the same complexity is absorbed by the system. Tesler's Law does not let us
+               delete the complexity, but it does let us choose where it lives, and the usable choice is almost always to move
+               it off the user.
+            </p>
+            <p>
+               Yablonski's chapter on applying psychological principles in design makes a related point: teams get the most
+               out of these laws when they turn them into shared design principles and keep them visible during design
+               reviews, rather than relying on personal taste (Yablonski, 2024, Ch. 11). If I were writing one principle for
+               my own team based on this post, it would be: <strong>"The system does the remembering."</strong>
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               A usable system respects the limits of the people using it. Working memory is small and fragile, so good designs
+               keep important information on the screen and let people recognize instead of recall. People run on habits and
+               mental models, so good designs stay consistent and match expectations. People need to know whether their
+               actions worked, so good designs give clear, immediate feedback. And because some complexity can never be
+               removed, Tesler's Law reminds us to make a deliberate choice about who carries it. When the system does the
+               remembering, the calculating, and the confirming, people can focus on what they actually came to do, whether
+               that is booking a hunt or submitting a pull request without second-guessing a green button.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Nielsen, J. (2020, November 15). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">https://www.nngroup.com/articles/ten-usability-heuristics/</a></li>
+                    <li>Norman, D. A. (2013). <em>The design of everyday things</em> (Rev. and expanded ed.). Basic Books.</li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/teslers-law/">https://lawsofux.com/teslers-law/</a></li>
+                </ol>
+                <p>Image credits: All screenshots and the Tesler's Law diagram were created by Roy Baker (2026) from his own booking prototype and are used with permission.</p>
+            </footer>
+         </article>
 
          <!-- Module 2.3 Blog Post Starts here -->
 
