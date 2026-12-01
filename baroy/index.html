@@ -881,6 +881,231 @@
          <!-- Module 2.3 Blog Post Starts here -->
 
          <!-- Module 3.1 Blog Post Starts here -->
+         <article class="blog-3-1">
+            <header class="article-header">
+               <h2>The Biggest Button Wins: How Layout and Controls Steer What Users Do</h2>
+            </header>
+
+            <h3>I Clicked the Green Button</h3>
+            <p>
+               In an earlier post I described a moment of confusion on GitHub. I submitted a pull request, the page said
+               "Ready to merge," and a large green "Merge pull request" button sat in the middle of the screen. That time I
+               stopped and asked for help. On another pull request, I did not stop. I clicked the green button. The page looked
+               like the natural next step, the button was the most noticeable thing on the screen, and clicking it felt like
+               finishing the job. It was not my job to finish. Merging is the instructor's step, and once I merged my own
+               work, the pull request was closed before it could be reviewed. I then had to explain what happened and figure
+               out what link to submit instead.
+            </p>
+            <p>
+               It would be easy to call that a user error and move on. But I did exactly what the screen invited me to do. The
+               layout told me where to look, the control told me what to do, and I followed. That is the subject of this post:
+               visual and interaction design choices do not just decorate an interface; they steer how people move through it.
+            </p>
+
+            <h3>Layout Is a Set of Suggestions</h3>
+            <p>
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> explains why the green button won so easily. Johnson
+               describes the mind as two systems. System one is fast, automatic, and unconscious. System two is slow, deliberate,
+               and conscious, and it is the part of us that thinks it is in charge (Johnson, 2021, p. 157). System one runs
+               10 to 100 times faster, but it works on shortcuts and guesses, and system two is often lazy enough to accept those
+               guesses (pp. 158-159). Because system one reacts first, people sometimes act before their conscious mind has even
+               decided that action is needed (p. 160).
+            </p>
+            <p>
+               Habits make this stronger. Johnson notes that well-learned actions become automatic and use almost none of our
+               limited attention (pp. 162-163). After years of online forms, checkouts, and installers, I have a deeply learned
+               routine: at the end of a process, press the big colorful button. GitHub's layout fed that habit perfectly. My system
+               one recognized the pattern, and my system two never woke up to ask, "Is this actually my step?"
+            </p>
+            <p>
+               This is why I now think of every layout as a set of suggestions. Placement, size, color, and contrast all answer
+               the user's unspoken question, "What should I do next?" Johnson's advice is to guide users toward their goals by
+               giving each choice point a clear information "scent," and to tell users explicitly what they need to know instead
+               of expecting them to deduce it (Johnson, 2021, p. 173). A screen that makes the wrong action the most obvious one
+               is still giving guidance. It is just giving bad guidance.
+            </p>
+
+            <h3>Law 1: The Von Restorff Effect, or Why One Thing Should Stand Out</h3>
+            <p>
+               The Von Restorff Effect, also called the isolation effect, says that when several similar items are present, the
+               one that differs from the rest is the one most likely to be noticed and remembered (Yablonski, 2024, Ch. 8).
+               Yablonski recommends making important information and key actions visually distinctive, but he also warns designers
+               to use restraint so distinctive elements do not compete with each other, and not to rely on color alone, since
+               not everyone perceives color the same way.
+            </p>
+            <p>
+               My GitHub experience is the Von Restorff Effect working exactly as described. The merge button was the only large,
+               saturated green element on a page of gray text and white boxes, so it captured my attention. The law itself is
+               neutral. It will make whatever you highlight the most likely thing to be clicked, so the real design question is
+               <strong>what deserves to stand out for this particular user at this particular moment?</strong> For someone with
+               permission to merge, that button is the right answer. For a student whose work still needs review, the most
+               distinctive element should have been a message like "Submitted. Waiting for instructor review."
+            </p>
+            <figure>
+               <img src="images/von-restorff-choose-hunt.png"
+                    alt="Mobile booking screen titled Choose your hunt. The selected Half-day hunt card is highlighted in green with a thicker border, two other hunt cards are plain white, and a single orange Continue button sits at the bottom.">
+               <figcaption>
+                  Von Restorff in my booking prototype: the selected option is the only green card, and the orange Continue
+                  button is the only orange element on every screen. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               I tried to apply this deliberately in the pheasant hunt booking prototype I built for this course. Every screen
+               has exactly one orange button, the primary action, and nothing else uses that color. When a customer picks a hunt,
+               the selected card turns green, gains a thicker border, and shows a filled radio button, so the difference is
+               carried by shape and position as well as color. Because only one thing on each screen is isolated, the customer
+               never has to wonder which of two loud buttons is the real one.
+            </p>
+
+            <h3>Law 2: The Aesthetic-Usability Effect, or Why Pretty Can Hide Problems</h3>
+            <p>
+               The Aesthetic-Usability Effect says that users often perceive attractive designs as easier to use, and they are
+               more tolerant of minor usability problems when a design looks good (Yablonski, 2024, Ch. 7). The idea comes from
+               a study by Kurosu and Kashimura (1995) at Hitachi's Design Center. They showed participants 26 different layouts
+               for an ATM screen and found that ratings of how easy the layouts looked to use were more strongly tied to how
+               beautiful they looked than to measures of how usable they actually were.
+            </p>
+            <figure>
+               <img src="images/aesthetic-usability-landing.png"
+                    alt="Landing screen for a fictional outfitter called Ridgeview Upland Hunts with a green and gold illustrated field, the headline Guided pheasant hunts booked in about 3 minutes, a checklist of what every hunt includes, and a card that says From 195 dollars per hunter, pay at check-in.">
+               <figcaption>
+                  The prototype's landing screen uses a clean illustration and a calm palette to earn trust, but the price
+                  card underneath states the facts plainly. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               This effect has a helpful side and a dangerous side, and I have experienced both. On the helpful side, a polished
+               design buys goodwill. A customer booking a guided hunt is spending real money with a small business they may have
+               never heard of, and a clean, confident landing page makes the business look trustworthy enough to try. On the
+               dangerous side, polish can hide real problems. In my first blog post I described a hunting outfitter's website
+               where a change to 50% deposits broke the payment page. The booking form looked fine and the website looked fine,
+               and that appearance is part of why nobody suspected a problem until customers could not pay.
+            </p>
+            <p>
+               Kate Moran of the Nielsen Norman Group explains that the effect has limits. An attractive design can make people
+               forgive minor problems, but not major ones, and in usability testing it can mask problems because participants
+               praise the visuals even after struggling with a task (Moran, 2024). Her advice is to watch what people actually do
+               rather than what they say. GitHub's page was polished, professional, and calm, and that polish helped me trust the
+               green button without questioning it. A good-looking screen is a promise, and the interaction logic underneath has
+               to keep that promise.
+            </p>
+
+            <h3>Law 3: Postel's Law, or Why the System Should Bend Instead of the User</h3>
+            <p>
+               Postel's Law comes from early internet engineering: be conservative in what you do and liberal in what you accept
+               from others. Yablonski applies it to interface design by encouraging designers to be flexible and tolerant about
+               the input people provide, to anticipate many kinds of input, and to translate that input into what the system
+               needs, while still defining clear boundaries and giving clear feedback (Yablonski, 2024, Ch. 5).
+            </p>
+            <p>
+               Phone number fields are the classic example. Baymard Institute's checkout testing found that 89% of users enter
+               numerical inputs like phone numbers in several different ways, even when the site shows an example of the format
+               it wants (Scott, 2017). Every site that rejects "(509) 555-0142" because it wanted "509-555-0142" is making the
+               user do the translation work that a computer is much better at. Johnson makes the same point from a cognitive
+               angle: computers are good at calculating and converting, and people are not, so designers should not make people
+               calculate (Johnson, 2021, p. 212).
+            </p>
+            <figure>
+               <img src="images/postels-law-phone-field.png"
+                    alt="Your details form with name, email, and mobile phone fields, each with a green check mark. Helper text under the phone field says Any format works. We text a reminder the day before. The hunting license field is marked optional with the placeholder Add at check-in.">
+               <figcaption>
+                  Postel's Law on the details screen: the phone field accepts any format and says so, and the license number
+                  can wait until check-in. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               In the prototype, the phone field accepts any format and says so with the helper text "Any format works." The
+               hunting license number is optional and can be added at check-in, because asking for it online would stop people
+               who do not have it in front of them. The "conservative in what you do" half of the law shows up on the calendar.
+               Instead of accepting any date and then returning an error, the calendar only offers dates and times that can
+               actually be booked. Full time slots are grayed out and offer a waitlist, and booked days look different from open
+               days.
+            </p>
+            <figure>
+               <img src="images/calendar-low-risk.png"
+                    alt="Calendar for November 2026 where open days are circled, booked days are underlined and gray, Saturday the 21st is selected in dark green, the 7:30 AM slot shows 3 of 6 spots open with a check mark, and the full 12:30 PM slot is grayed out with the text Full. Join the waitlist instead.">
+               <figcaption>
+                  The calendar is conservative in what it offers: only open dates are tappable, and a full slot explains itself
+                  instead of producing an error. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+
+            <h3>Why My Merge Experience Went Wrong (and What Would Have Fixed It)</h3>
+            <p>
+               Putting these ideas together explains my frustrating experience better than "I clicked the wrong thing." Johnson
+               argues that people explore and learn more when a system is low risk, and he lists four ways to create a low-risk
+               environment: prevent errors where possible, deactivate invalid commands, make errors easy to detect, and allow users
+               to undo or correct errors easily (Johnson, 2021, pp. 198-199). My merge experience missed several of these:
+            </p>
+            <ul>
+               <li>
+                  <strong>The error was not prevented.</strong> The most visually isolated element on the page was the action I
+                  should not have taken, which is the Von Restorff Effect working against the user.
+               </li>
+               <li>
+                  <strong>The command was not deactivated for my situation.</strong> Technically I had permission, but the page
+                  had no way to know that, in this workflow, merging was someone else's job.
+               </li>
+               <li>
+                  <strong>The status was not explicit.</strong> "Ready to merge" described the code, not my progress. A message
+                  like "Your pull request is submitted" would have told me I was done, which is the kind of explicit status
+                  Johnson recommends (Johnson, 2021, p. 173).
+               </li>
+               <li>
+                  <strong>Recovery was not easy.</strong> Once the merge happened, there was no simple undo, so a two-second
+                  click turned into a conversation and a workaround.
+               </li>
+            </ul>
+            <p>
+               Compare that with interface logic that works well: the "Undo" message many email apps show for a few seconds after
+               you press Send. It accepts that system one will sometimes act before system two catches up, and it builds a safety
+               net into the interaction instead of blaming the user. That small toast message makes sending email feel low risk,
+               and that is exactly what Johnson means when he says low-risk systems invite people to try things.
+            </p>
+            <p>
+               Wording matters too. Johnson describes the framing effect: people make different decisions depending on how the
+               same choice is worded, because system one reacts to the framing before system two weighs the facts (Johnson, 2021,
+               pp. 205-206). On the prototype's review screen, I chose to frame the payment as "Due today: $0. Free cancellation
+               until Nov 19" rather than leading with the total. Both statements are true, but one makes the customer feel safe
+               enough to finish booking.
+            </p>
+
+            <h3>What I'm Taking Into My Own Designs</h3>
+            <p>
+               As an IT leader, I approve, build, and support a lot of internal tools, and this module changed the questions I
+               plan to ask in design reviews:
+            </p>
+            <ol>
+               <li>What is the single most visually distinctive element on this screen, and is it the right action for this user right now?</li>
+               <li>Does the polish match the function, and have we watched real people complete the task instead of just asking whether they like it?</li>
+               <li>Where are we forcing users to match our format, and could the system accept their input and translate it instead?</li>
+               <li>If someone clicks the loud button by habit, can they see what happened and undo it?</li>
+            </ol>
+
+            <h3>Conclusion</h3>
+            <p>
+               Users rarely read an interface the way designers imagine. They scan, they follow habits, and they let the fastest
+               part of their mind make the first move. Layout and control design decide where that first move goes. The Von
+               Restorff Effect tells us that whatever stands out will be clicked, so designers must choose carefully what stands
+               out. The Aesthetic-Usability Effect tells us that beauty earns trust, so the logic underneath has to deserve it.
+               Postel's Law tells us to bend the system around the user's input instead of bending the user around the system.
+               Johnson's research ties them together: design for system one, protect people from its mistakes, and make recovery
+               easy. I clicked the green button because the interface asked me to. The next time I design a screen, I want the
+               biggest button to be the one that is actually right.
+            </p>
+
+            <footer class="article-footer">
+               <h3>Sources:</h3>
+               <ol>
+                  <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                  <li>Kurosu, M., &amp; Kashimura, K. (1995). Apparent usability vs. inherent usability: Experimental analysis on the determinants of the apparent usability. In <em>Conference Companion on Human Factors in Computing Systems (CHI '95)</em> (pp. 292&ndash;293). ACM. <a href="https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm">https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm</a></li>
+                  <li>Moran, K. (2024, February 3). <em>The aesthetic-usability effect</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/aesthetic-usability-effect/">https://www.nngroup.com/articles/aesthetic-usability-effect/</a></li>
+                  <li>Scott, E. (2017, November 28). <em>Consider using localized input masks for "phone" and other restricted inputs (64% aren't taking advantage of input masking)</em>. Baymard Institute. <a href="https://baymard.com/research-articles/input-masking-form-field">https://baymard.com/research-articles/input-masking-form-field</a></li>
+                  <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media.</li>
+               </ol>
+               <p>Image credits: All four screenshots are from a booking prototype for a fictional outfitter, designed and captured by Roy Baker (2026), and are used with permission.</p>
+            </footer>
+         </article>
 
          <!-- Module 3.2 Blog Post Starts here -->
 

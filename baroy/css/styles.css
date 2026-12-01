@@ -238,3 +238,54 @@ blockquote {
     font-size: 1.1rem;
   }
 }
+
+
+/* ---------------------------------------------------
+   MODULE 3.1: BLOG POST STYLES
+--------------------------------------------------- */
+
+/* Blog headings: background color, contrasting text, 16px padding */
+.article-header {
+  background-color: #2f4a35;
+  color: #ffffff;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.article-header h2 {
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Blog content (everything except the heading): 0 top/bottom, 16px left/right */
+article > *:not(.article-header) {
+  padding: 0 1rem;
+}
+
+/* Responsive images: full width up to 480px */
+img {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+/* Paragraphs, lists, and figcaptions: weight 300, 14px */
+p,
+ul,
+ol,
+li,
+figcaption {
+  font-weight: 300;
+  font-size: 0.875rem;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: #444;
+  font-style: italic;
+}
