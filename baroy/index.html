@@ -9,7 +9,21 @@
    <body>
 <!-- Page Header  -->
       <header class="page-header">
-         <h1>Portfolio</h1>
+         <div class="header-bar">
+            <h1 class="logo">
+               <a href="#"><span class="logo-mark">RB</span><span class="logo-text">Roy Baker <span class="logo-tagline">Design Journal</span></span></a>
+            </h1>
+            <nav class="site-nav" aria-label="Main navigation">
+               <ul class="nav-links">
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Projects</a></li>
+                  <li><a href="#">Resume</a></li>
+                  <li><a href="#">Contact</a></li>
+               </ul>
+            </nav>
+         </div>
       </header>
 <!-- Main Content Area  -->
       <main>
@@ -1108,6 +1122,243 @@
          </article>
 
          <!-- Module 3.2 Blog Post Starts here -->
+         <article class="blog-3-2">
+            <header class="article-header">
+               <h2>The Last Ten Seconds: Timing, Motion, and the Ethics of a Good Ending</h2>
+            </header>
+
+            <h3>The Part Customers Remember</h3>
+            <p>
+               In my first blog post I wrote about a hunting outfitter that switched to 50% deposits, and how that change broke
+               the payment page on their booking form. What I didn't think about at the time was <em>where</em> in the journey
+               the failure happened. Customers picked a hunt, chose a date, entered their party size, and filled in their details.
+               Every one of those steps worked. Then, at the very last step, the moment they were ready to commit, the payment
+               page failed. A booking process that was mostly fine ended in a dead end, and that dead end is what people
+               remembered.
+            </p>
+            <p>
+               That experience is a good way into this module's readings, which focus on timing, responsiveness, motion, and
+               errors. Taken together, they argue that how an interaction <strong>feels</strong> is shaped less by how long it
+               lasts or how fast the server is than by a few specific moments: the instant after a tap, the wait while something
+               processes, the moment something goes wrong, and the ending. Those moments also put the most power in the
+               designer's hands, which is why this post ends with ethics.
+            </p>
+
+            <h3>Responsiveness Is a Conversation, Not a Speed</h3>
+            <p>
+               Jeff Johnson opens Chapter 14 of <em>Designing with the Mind in Mind</em> with a claim that surprised me: decades
+               of research show that perceived responsiveness matters more to user satisfaction than raw effectiveness (Johnson,
+               2021, p. 235). He separates responsiveness from performance. Performance is how much computing gets done per unit
+               of time; responsiveness is whether the system keeps up with the person, keeps them informed, and doesn't make them
+               wait unexpectedly. A responsive system lets you know right away that your input was received and gives some idea of
+               how long an operation will take, even when it can't finish immediately (p. 236).
+            </p>
+            <p>
+               Johnson turns this into concrete deadlines based on how the brain works. A button has about 0.1 second to show it
+               was pressed, or the connection between cause and effect starts to break (Johnson, 2021, p. 246). If an operation
+               will take longer than that, the system should acknowledge the action within 0.1 second and show a busy or progress
+               indicator within 1 second (p. 247). About 10 seconds is the span of a "unit task," the chunk of work people hold
+               in mind before taking a mental break, so long delays in the middle of a task are especially disruptive (p. 248).
+               He also gives practical rules for progress indicators: show work remaining rather than work completed, and use
+               human-scale wording like "about 4 minutes" instead of "240 seconds" (pp. 249-250).
+            </p>
+            <p>
+               The way I've come to think about it is that an interface is having a conversation with the user. If you ask a
+               person a question and they stare at you in silence for three seconds, you wonder whether they heard you. Software
+               is no different. Silence after a tap feels broken, even if the system is working hard behind the scenes.
+            </p>
+
+            <h4>UX Law 1: The Doherty Threshold</h4>
+            <p>
+               Jon Yablonski's <em>Laws of UX</em> puts a number on this conversation. The Doherty Threshold says productivity
+               soars when a computer and its users interact at a pace under 400 milliseconds, so that neither has to wait on the
+               other (Yablonski, 2024, Ch. 10). The idea comes from IBM researchers Walter Doherty and Ahrvind Thadani, whose
+               1982 work pushed the accepted standard for response time from 2 seconds down to 400 milliseconds. Yablonski makes
+               the case that speed is not just a technical detail but a core design feature, because slow processing and missing
+               feedback quickly turn into frustration and leave a lasting negative impression.
+            </p>
+            <p>
+               When a real wait can't be avoided, Yablonski recommends managing <em>perceived</em> performance with things like
+               animation and progress bars. In my booking prototype, the processing screen does exactly what Johnson and Yablonski
+               describe. Instead of a spinner on a blank page, it tells the customer what is happening ("Holding your spots"),
+               repeats what they booked (the date and time), and sets an honest expectation ("This takes a few seconds"). The wait
+               is the same length either way, but the customer is never left wondering whether their tap worked.
+            </p>
+
+            <h3>Motion: Helpful Until It Isn't</h3>
+            <p>
+               Motion is part of timing. A short animation can show where something came from or where it went, confirm that an
+               item was added, or keep someone oriented during a wait. Johnson points out that when someone drags or resizes an
+               object, the on-screen feedback must never lag more than 0.1 second behind their hand, or hand-eye coordination
+               falls apart (Johnson, 2021, p. 246). Good motion is fast, follows the user's action, and means something.
+            </p>
+            <p>
+               But motion that delights one person can make another person physically ill. The W3C's accessibility guidance
+               explains that some people experience distraction or nausea from animated content, including people with vestibular
+               disorders, and recommends that non-essential motion triggered by user interactions can be turned off (World Wide Web
+               Consortium [W3C], 2023). One accepted technique is the CSS <code>prefers-reduced-motion</code> media query, which
+               respects the reduced-motion setting someone has chosen on their device. I added it to this site: the navigation
+               links have a short hover transition, and the stylesheet turns that transition off for anyone who has asked their
+               device to reduce motion. It is a small thing, but it is the difference between motion that serves the user and
+               motion that serves the designer's taste.
+            </p>
+
+            <h3>Designing for the Moments People Remember</h3>
+
+            <h4>UX Law 2: The Peak-End Rule</h4>
+            <p>
+               The Peak-End Rule says that people judge an experience largely by how they felt at its most intense point and at
+               its end, rather than by the total or average of every moment (Yablonski, 2024, Ch. 6). Yablonski adds that people
+               recall negative experiences more vividly than positive ones, which means a single bad moment can outweigh a lot
+               of good ones.
+            </p>
+            <p>
+               The research behind the rule is memorable in its own right. Kahneman, Fredrickson, Schreiber, and Redelmeier (1993)
+               had participants hold a hand in painfully cold water in two trials. The short trial was 60 seconds at 14&deg;C.
+               The long trial was the same 60 seconds followed by 30 more seconds while the water warmed slightly to 15&deg;C,
+               which was still painful but less so. When asked which trial to repeat, most participants chose the longer one.
+               They endured more total pain because the memory of the long trial ended on a better note.
+            </p>
+            <p>
+               This is exactly why the outfitter's payment failure hurt so much. It was the worst moment of the process and also
+               the last one, so it served as both the peak and the end. In my redesign, I put a lot of effort into the final
+               screen. "You're booked, Sam!" comes with a large check mark, a summary card, a short "Before you go" list, buttons to
+               add the hunt to a calendar or get directions, and a reminder that plans can be changed or cancelled for free until
+               two days before the hunt. The goal is for the last thing a customer feels to be confidence, not relief that it
+               finally worked.
+            </p>
+
+            <h4>Errors Are Peaks, Too</h4>
+            <p>
+               If negative moments are remembered most vividly, then error handling is one of the most important parts of an
+               experience to design. Johnson's Chapter 15 separates two types of errors. <strong>Mistakes</strong> are errors of
+               conscious decision based on a faulty mental model, while <strong>slips</strong> are unintended actions, like
+               sending a text to the wrong person (Johnson, 2021, pp. 259-260). Each type needs a different kind of design help.
+               Slips can be reduced with clear status, large and well-spaced targets, and a "process funnel" that keeps people on
+               a straight path to their goal (pp. 267-268). Recovery is the other half: Johnson recommends making actions
+               reversible, the way airlines and hotels let customers cancel reservations without penalty for a period of time,
+               and offering undo wherever possible (pp. 269-271).
+            </p>
+            <p>
+               He also warns about a trap that I recognize from my own experience. Confirmation dialogs are meant to protect people
+               from risky actions, but because the answer is usually "yes," confirming becomes an automatic habit, and people click
+               through without thinking. Johnson calls this a capture slip, and it defeats the purpose of the confirmation
+               (Johnson, 2021, pp. 271-272). A better safety net is often reversibility, like the free cancellation window in my
+               prototype, because it protects people <em>after</em> the slip instead of hoping they read one more dialog.
+            </p>
+
+            <h4>UX Law 3: Fitts's Law, Even in Cold Hands</h4>
+            <p>
+               Johnson's Chapter 13 explains Fitts's Law: the larger a target is and the closer it is to where the pointer or
+               finger starts, the faster and more accurately people can hit it (Johnson, 2021, p. 225). He opens the chapter
+               by listing reasons a person's hand might not be steady, including stress, medication, a bumpy ride, or simply an
+               unfamiliar device. My customers are hunters checking a booking on their phone in a cold truck or at a
+               windy check-in table. Cold, gloved fingers are exactly the situation Fitts's Law warns about, so every primary
+               button in the prototype spans the full width of the screen and sits low where the thumb can reach it, and the
+               smaller paired buttons on the confirmation screen are spaced apart so a slip doesn't trigger the wrong action.
+            </p>
+
+            <div class="image-bar">
+               <figure>
+                  <img src="images/extras-nothing-preselected.png"
+                       alt="Extras screen with three optional add-ons (bird cleaning, field lunch, shotgun rental), all unchecked, and the text Nothing is added unless you choose it. A running total of 585 dollars appears above the Continue to review button.">
+                  <figcaption>Nothing pre-checked: extras are opt-in and the running total stays visible.</figcaption>
+               </figure>
+               <figure>
+                  <img src="images/processing-honest-wait.png"
+                       alt="Processing dialog with a spinner and the text Holding your spots, Saturday, Nov 21 at 7:30 AM, This takes a few seconds.">
+                  <figcaption>An honest wait: what is happening, for which booking, and roughly how long.</figcaption>
+               </figure>
+               <figure>
+                  <img src="images/confirmed-peak-end.png"
+                       alt="Confirmation screen reading You're booked, Sam! with a summary card for a half-day pheasant hunt on Saturday, Nov 21, a Before you go checklist, Add to calendar and Get directions buttons, and a note that plans can be changed or cancelled free until Nov 19.">
+                  <figcaption>The end of the journey is designed to leave the customer confident, not just finished.</figcaption>
+               </figure>
+            </div>
+            <p class="image-credit">Screenshots from Roy Baker's pheasant hunt booking prototype for a fictional outfitter (2026).</p>
+
+            <h3>With Power Comes Responsibility</h3>
+            <p>
+               Everything above can be turned around. The same psychology that helps people can be used to push them. Yablonski's
+               final chapter, "With Power Comes Responsibility," makes the point that technology shapes behavior and that the
+               psychological principles in his book can just as easily be used to exploit people as to help them (Yablonski, 2024,
+               Ch. 12). Designers, he argues, have a responsibility to think about the consequences of what they build and to ask
+               whether a design serves the user's goals or only the business's metrics.
+            </p>
+            <p>
+               The Federal Trade Commission has documented what happens when that responsibility is ignored. Its staff report
+               describes "dark patterns" as design practices that trick or manipulate people into buying products or giving up
+               their privacy, and it found these patterns across many industries, from e-commerce to subscriptions to cookie
+               banners (Federal Trade Commission [FTC], 2022). Examples include hidden recurring charges, key terms buried in
+               dense text, and privacy choices designed to be hard to reject. The report also makes clear that these practices
+               can violate the law.
+            </p>
+            <p>
+               What struck me most is that every law in this post has a dark version. Looking at them side by side helped me
+               define where the line is:
+            </p>
+
+            <div class="two-column">
+               <section class="column">
+                  <h4>Persuasion That Helps</h4>
+                  <ul>
+                     <li><strong>Doherty Threshold:</strong> fast feedback and honest progress messages so people know their action worked.</li>
+                     <li><strong>Peak-End Rule:</strong> a clear, useful ending with the real total, next steps, and a way to cancel.</li>
+                     <li><strong>Fitts's Law:</strong> making the action the user came to do big and easy to reach.</li>
+                     <li><strong>Scarcity:</strong> showing "3 of 6 spots open" because it is true and helps people plan.</li>
+                  </ul>
+               </section>
+               <section class="column">
+                  <h4>Persuasion That Exploits</h4>
+                  <ul>
+                     <li><strong>Doherty Threshold:</strong> fake "searching for the best price" delays designed to make a result seem more valuable.</li>
+                     <li><strong>Peak-End Rule:</strong> a cheerful confirmation screen that distracts from fees added at the last step.</li>
+                     <li><strong>Fitts's Law:</strong> a huge "Accept all" button next to a tiny "Manage settings" link.</li>
+                     <li><strong>Scarcity:</strong> countdown timers and "only 1 left!" messages that are not real.</li>
+                  </ul>
+               </section>
+            </div>
+
+            <p>
+               The Doherty example deserves a closer look, because Yablonski himself notes that purposefully adding a delay can
+               increase a process's perceived value and build trust (Yablonski, 2024, Ch. 10). That can be ethical. A brief pause
+               that lets someone see their booking being confirmed may genuinely reassure them. But if the pause exists to make a
+               trivial process look like hard work, or to keep someone on a page longer, it is deception dressed up as
+               reassurance. My test is simple: <strong>would the technique still work if the user understood exactly what it was
+               doing?</strong> An honest progress message would. A fake countdown timer would not.
+            </p>
+            <p>
+               I applied that test to my prototype. The Extras screen says "Nothing is added unless you choose it," every add-on
+               starts unchecked, and the running total is always visible. Nothing is pre-selected, nothing is hidden until the end,
+               and the cancellation policy appears before payment, not after. As someone who leads IT teams and approves the
+               systems other people have to use every day, I think this test belongs in design reviews right next to performance
+               and security.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               Timing, motion, and error handling are not polish added at the end of a project. They are how an interface talks to
+               people. Johnson's research shows that the human brain runs on deadlines: 0.1 second to feel cause and effect, 1
+               second to keep a conversation going, 10 seconds to hold a task in mind. The Doherty Threshold reminds us that speed
+               is a design feature. The Peak-End Rule reminds us that people remember the worst moment and the last moment, so
+               errors and endings deserve the most care. Fitts's Law reminds us that real hands, sometimes cold and shaky, have to
+               hit what we design. And Yablonski's final chapter, backed by the FTC's findings, reminds us that the same knowledge
+               can help or exploit. The outfitter's customers deserved an ending that worked. Every user deserves an ending that is
+               honest.
+            </p>
+
+            <footer class="article-footer">
+               <h3>Sources:</h3>
+               <ol>
+                  <li>Federal Trade Commission. (2022). <em>Bringing dark patterns to light</em> [Staff report]. <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf">https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf</a></li>
+                  <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                  <li>Kahneman, D., Fredrickson, B. L., Schreiber, C. A., &amp; Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. <em>Psychological Science, 4</em>(6), 401&ndash;405. <a href="https://doi.org/10.1111/j.1467-9280.1993.tb00589.x">https://doi.org/10.1111/j.1467-9280.1993.tb00589.x</a></li>
+                  <li>World Wide Web Consortium. (2023). <em>Understanding success criterion 2.3.3: Animation from interactions</em>. W3C Web Accessibility Initiative. <a href="https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions">https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions</a></li>
+                  <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media.</li>
+               </ol>
+               <p>Image credits: The three screenshots are from a booking prototype for a fictional outfitter, and the page header illustration was created for this site. All were designed by Roy Baker (2026) and are used with permission.</p>
+            </footer>
+         </article>
 
       </main>
 <!-- Page Footer  -->
