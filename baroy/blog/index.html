@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="css/styles.css" rel="stylesheet">
+      <title>Roy Baker | Portfolio</title>
+   </head>
+   <body>
+<!-- Page Header  -->
+      <header class="page-header">
+         <div class="header-bar">
+            <h1 class="logo">
+               <a href="#"><span class="logo-mark">RB</span><span class="logo-text">Roy Baker <span class="logo-tagline">Design Journal</span></span></a>
+            </h1>
+            <nav class="site-nav" aria-label="Main navigation">
+               <ul class="nav-links">
+                  <li><a href="../index.html">Home</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Projects</a></li>
+                  <li><a href="#">Resume</a></li>
+                  <li><a href="#">Contact</a></li>
+               </ul>
+            </nav>
+         </div>
+      </header>
+<!-- Main Content Area  -->
+      <main>
+         <!-- Module 1.1 Blog Post Starts Here-->
+         <article>
+            <header class="article-header">
+               <h2>The Day a 50% Deposit Broke Our Checkout: A Lesson in Systems Thinking</h2>
+            </header>
+            <h3>A Simple Request</h3>
+            <p>
+              A while back, our team was building a website for a hunting outfitter. The site did what most small-business
+              sites need to do: show the hunts, answer common questions, and let a customer book and pay through an online
+              form. We used Jotform for booking, and the form passed the customer's total through to the payment step. It
+              worked, the client was happy, and bookings were coming in.
+            </p>
+            <p>
+              Then the client asked for what sounded like a small change: let customers pay a 50% deposit up front instead of
+              the full price. That seemed easy enough. We updated the wording on the website so customers knew they only
+              needed to pay half today, and we changed the Jotform so the amount due reflected the deposit. On paper, two
+              small edits. In practice, the payment page stopped working. Customers who reached the checkout could not
+              complete a payment, which for an outfitter is about the worst failure a website can have. The booking form
+              looked fine, the website looked fine, and yet the one thing the whole system existed to do was broken.
+            </p>
+            <p>
+              What went wrong was not really a coding mistake. It was a thinking mistake. We had treated the website, the
+              form, the pricing logic, and the payment processor as separate pieces that we could change one at a time. They
+              were never separate. They were parts of one system, and we changed a part without understanding how it was
+              connected to the whole. That experience is the best explanation I have for why systems thinking matters.
+            </p>
+
+            <h3>What Systems Thinking Means to Me</h3>
+            <p>
+              Systems thinking is the habit of looking at the whole and the connections before looking at
+              the parts. It means asking, "What else does this touch?" before asking, "How do I fix this piece?" A system is
+              not just a collection of components; it is the components plus the relationships between them, plus the
+              purpose they serve together. If you only see the components, you will miss most of what actually makes the
+              system behave the way it does.
+            </p>
+            <p>
+              Donella Meadows describes a system as a set of elements that are interconnected in a way that produces a
+              particular pattern of behavior over time, and she argues that a system's behavior comes mostly from its
+              structure and its interconnections rather than from any single element (Meadows, 2008). That idea changed how I
+              think about our deposit problem. The elements of our booking system were easy to list: web pages, a form, a
+              price, a payment gateway, and a confirmation email. But the behavior that mattered, a customer successfully
+              paying for a hunt, came from how those elements were wired together. We changed the interconnections without
+              noticing, and the behavior changed with them.
+            </p>
+            <p>
+              The International Council on Systems Engineering (INCOSE) puts systems thinking at the foundation of the whole
+              discipline, describing it as a perspective that sharpens our awareness of wholes and of how the parts within
+              those wholes relate to each other (INCOSE, 2023). I like that wording because it frames systems thinking as a
+              kind of awareness, not a tool or a diagram. It is a way of paying attention.
+            </p>
+
+            <h3>How It Differs From Linear Thinking</h3>
+            <p>
+              Most of us are trained to think in a straight line: identify the problem, find the cause, apply the fix, move
+              on. Linear thinking is useful. It is how we troubleshoot a printer or follow a recipe. It assumes that cause and
+              effect are close together, that one change produces one result, and that if each part works on its own, the
+              whole thing will work.
+            </p>
+            <p>
+              Our deposit change was a perfect example of linear thinking. The request was "show a 50% deposit," so the fix
+              was "change the text and change the form." Each step made sense on its own. The problem was that the amount on
+              the form was not just a number on a screen. It fed the payment step, which had its own expectations about the
+              amount it would receive and how that amount was calculated. When we changed the form, we changed an input to
+              another part of the system that we were not looking at. The cause (editing the form) and the effect (a broken
+              checkout) were connected, but they showed up in different places, which is exactly what linear thinking tends
+              to miss.
+            </p>
+            <p>
+              I see three key differences between the two ways of thinking:
+            </p>
+            <ul>
+              <li>
+                <strong>Parts versus relationships.</strong> Linear thinking asks whether each piece works. Systems thinking
+                asks whether the pieces work together. Our form worked. Our website worked. Together, they did not.
+              </li>
+              <li>
+                <strong>Close effects versus distant effects.</strong> Linear thinking expects results to appear right where
+                the change was made. Systems thinking expects changes to ripple outward, sometimes into parts of the system
+                that seem unrelated. Meadows (2008) points out that the effects of a change in a system can be delayed and can
+                appear far from where the change was made, which is why simple fixes often surprise us.
+              </li>
+              <li>
+                <strong>One-time fixes versus whole-life view.</strong> Linear thinking solves today's problem. Systems
+                thinking asks how a change will hold up over the life of the system. A 50% deposit also means there is a
+                balance due later, which raises new questions about reminders, records, refunds, and what the customer sees
+                in their confirmation email. A linear fix never asks those questions.
+              </li>
+            </ul>
+            <p>
+              I do not think linear thinking is wrong. It is the right tool for simple, contained problems. The trouble is
+              that modern digital systems are rarely simple or contained. A small business website today is often a
+              combination of a content management system, third-party forms, payment processors, email services, and
+              analytics, each built by a different company and connected through settings and integrations that are easy to
+              forget. In that kind of environment, linear thinking is not just incomplete; it is risky.
+            </p>
+
+            <h3>Why a Model-Based Approach Fits Complex Digital Systems</h3>
+            <p>
+              If systems thinking is the mindset, a model-based approach is one of the most practical ways to put that
+              mindset to work. In <em>Systems Engineering Demystified</em>, Jon Holt explains that systems engineering exists
+              largely to manage complexity, to build shared understanding, and to improve communication between the people
+              involved, and he argues that model-based systems engineering (MBSE) is the most effective way to do that
+              (Holt, 2023). In MBSE, the model becomes the central, connected source of information about the system, and
+              diagrams and documents are views generated from that model rather than separate, disconnected files
+              (Holt, 2023).
+            </p>
+            <p>
+              That distinction between a model and a collection of documents is the key idea for me. When we built the
+              outfitter's site, our "documentation" was scattered: some notes in an email thread, some settings inside
+              Jotform, some details inside the payment account, and a lot of knowledge that only lived in people's heads. No
+              single place showed how the price on the website, the calculation in the form, and the amount sent to payment
+              were connected. Every piece of information existed, but nothing tied it together. That is exactly the gap a
+              model is meant to close.
+            </p>
+            <p>
+              A model-based approach fits complex digital systems for several reasons:
+            </p>
+            <ul>
+              <li>
+                <strong>It makes connections visible.</strong> Even a simple model of our booking system, showing the website,
+                the form, the pricing rules, the payment gateway, and the confirmation email as connected blocks, would have
+                shown that changing the amount due affects the payment step. Holt (2023) emphasizes that systems are defined
+                by their interfaces as much as by their parts, and the interface between our form and our payment processor
+                is precisely where things broke.
+              </li>
+              <li>
+                <strong>It keeps one version of the truth.</strong> When information lives in one connected model, a change to
+                the deposit rule can be traced to every place that depends on it. When information lives in separate
+                documents, each copy can quietly drift out of date.
+              </li>
+              <li>
+                <strong>It supports impact analysis before the change.</strong> A model lets you ask, "If we change this, what
+                else moves?" before you touch the live system. That turns a surprise outage into a planned update.
+              </li>
+              <li>
+                <strong>It helps people talk to each other.</strong> The client, the web designer, and whoever manages the
+                payment account all see the system differently. A shared model gives everyone the same picture, which is the
+                communication benefit Holt (2023) describes. The client's request ("allow deposits") and the technical reality
+                ("the payment step depends on the form's calculated total") could have been discussed in the same
+                conversation.
+              </li>
+              <li>
+                <strong>It treats the system as something with a life cycle.</strong> INCOSE (2023) frames systems engineering
+                around the full life cycle of a system, not just the moment it is built. A model gives you something to
+                update as the system changes over time, so the next change starts from an accurate picture instead of a
+                guess.
+              </li>
+            </ul>
+            <p>
+              It is fair to ask whether a full MBSE effort is overkill for a small business website. Holt's examples often
+              involve large, high-stakes systems, and nobody needs a formal modeling language to run a booking form. But I do
+              not think the lesson depends on scale. The principle is to build a connected representation of the system and
+              reason from it, and that can be as light as a single diagram that shows every component and every connection.
+              The size of the model should fit the size of the risk. For a business whose income runs through one checkout
+              page, even a small model would have been worth the hour it took to draw.
+            </p>
+
+            <h3>What I Would Do Differently</h3>
+            <p>
+              Looking back, the fix for our broken payment page took far less time than the confusion before it. Once we
+              stopped looking at the form by itself and traced the whole path, from the price on the web page to the amount
+              the payment processor received, the problem was easy to see. The lesson was not "be more careful with
+              Jotform." The lesson was to think about the system first.
+            </p>
+            <p>
+              If I received the same request today, I would approach it differently:
+            </p>
+            <ol>
+              <li>
+                <strong>Map the system before changing it.</strong> Sketch every part involved in a booking, from the hunt
+                page to the confirmation email, and draw the connections between them.
+              </li>
+              <li>
+                <strong>Follow the change through the map.</strong> Ask what the deposit affects at each step: the displayed
+                price, the form calculation, the payment amount, the receipt, the balance due, and the refund policy.
+              </li>
+              <li>
+                <strong>Test the whole journey, not just the edited piece.</strong> Run a complete test booking, all the way
+                through payment, before the change goes live.
+              </li>
+              <li>
+                <strong>Update the model afterward.</strong> Record the new deposit rule and its connections so the next
+                person who touches the system starts with an accurate picture.
+              </li>
+            </ol>
+
+            <h3>Conclusion</h3>
+            <p>
+              Systems thinking sounds abstract until you watch a "simple" change take down the most important page on a
+              client's website. Linear thinking told us that changing the price on the form was a single, contained task.
+              Systems thinking would have told us that the price was a connection point between the website, the form, and the
+              payment processor, and that changing it meant changing the relationship between all three. As Meadows (2008)
+              reminds us, a system's behavior comes from its structure, and as Holt (2023) shows, a model is how we make that
+              structure visible and manageable. For anyone working in digital environments, where almost every product is
+              really a set of connected services, that combination of mindset and method is not optional. It is how we avoid
+              breaking the things our clients depend on, and it is how we build systems that keep working as they grow and
+              change.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Holt, J. (2023). <em>Systems engineering demystified: Apply modern, model-based systems engineering techniques to build complex systems</em> (2nd ed.). Packt Publishing.</li>
+                    <li>INCOSE. (2023). <em>INCOSE systems engineering handbook</em> (D. D. Walden, T. M. Shortell, G. J. Roedler, B. A. Delicado, O. Mornas, Y. Yew-Seng, &amp; D. Endler, Eds.; 5th ed.). Wiley.</li>
+                    <li>Meadows, D. H. (2008). <em>Thinking in systems: A primer</em> (D. Wright, Ed.). Chelsea Green Publishing.</li>
+                </ol>
+            </footer>
+         </article>
+
+         <!-- Module 1.2 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>Websites Don't Launch, They Live: Why Life Cycle Thinking Matters</h2>
+            </header>
+            <h3>The Myth of "Done"</h3>
+            <p>
+               In my last post, I wrote about a hunting outfitter's website where a "simple" switch to 50% deposits broke the
+               payment page. That story had a second lesson that I did not fully appreciate until later. When we first built
+               the site, we treated launch day as the finish line. The pages were up, the booking form worked, and in our
+               minds the project was done. But the site kept living after launch. The client changed prices, added hunts,
+               switched to deposits, and asked for new features every season. Each of those changes was a new piece of
+               development happening on a system we had stopped thinking about as a whole.
+            </p>
+            <p>
+               That is the core idea behind life cycle thinking. A system is not something you build once. It is something
+               that is conceived, developed, used, supported, changed, and eventually retired. How we plan for that full
+               journey shapes how well the system holds up over time.
+            </p>
+
+            <h3>What Is the Systems Development Life Cycle?</h3>
+            <p>
+               The systems development life cycle (SDLC) is the path a system follows from the first idea to the day it is
+               shut down. It describes not just how a system gets built, but everything that happens to it during its life:
+               defining needs, designing, building, testing, deploying, operating, maintaining, and retiring. The
+               international standard for system life cycle processes, ISO/IEC/IEEE 15288, describes a common framework of
+               processes that apply across that whole span, from concept through retirement (ISO/IEC/IEEE, 2023).
+            </p>
+            <p>
+               Holt (2023) makes a useful distinction between a <em>life cycle</em> and a <em>life cycle model</em>. The life
+               cycle is the set of stages a system passes through, such as concept, development, production, utilization,
+               support, and retirement. The life cycle model describes how a project actually moves through those stages:
+               in what order, how often, and with how much overlap. Two teams can agree on the same stages and still run
+               their projects completely differently because they chose different models. Holt groups these models into
+               three broad types: linear, iterative, and incremental (Holt, 2023).
+            </p>
+            <p>
+               I find it helpful to think of the life cycle as the map and the model as the route. The map shows every place
+               the system will go. The route is the decision about how to travel it.
+            </p>
+
+            <h3>Linear Models: One Pass, In Order</h3>
+            <p>
+               A linear model moves through the stages one at a time, in sequence. Each stage is completed and signed off
+               before the next begins. The best-known example is the waterfall model, often traced back to Winston Royce's
+               1970 paper on managing large software projects (Royce, 1970).
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> Requirements are gathered up front, design is completed before building
+               begins, and testing happens near the end. Each stage produces documents that feed the next.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Linear models are easy to plan, schedule, and explain. Everyone knows what stage
+               the project is in, and progress is easy to measure. They work well when requirements are clear, stable, and
+               unlikely to change, such as when a system must meet a fixed regulation or contract.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Linear models assume we can know everything at the start, and that is rarely true.
+               Problems found late are expensive to fix because the work they depend on is already finished. The customer
+               may not see a working system until near the end, which means misunderstandings stay hidden for a long time.
+               Interestingly, Royce himself warned about this. His paper described the sequential approach and then pointed
+               out that it was risky, recommending feedback between stages and building a preliminary version first
+               (Royce, 1970). The "pure waterfall" many people criticize today is partly a misreading of the paper that made
+               it famous.
+            </p>
+
+            <h3>Iterative Models: Repeat and Refine</h3>
+            <p>
+               An iterative model moves through the life cycle stages in repeated cycles. Each cycle produces a better version
+               of the system, informed by what was learned in the previous cycle. Barry Boehm's spiral model is a classic
+               example. In the spiral, each loop includes setting objectives, identifying and reducing the biggest risks,
+               developing and testing, and planning the next loop (Boehm, 1988).
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> The whole system is revisited again and again. Early versions may be
+               rough prototypes, and later versions become more complete. Feedback drives the next cycle.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Iterative models handle uncertainty well. When requirements are unclear or likely
+               to change, each cycle gives the team and the customer a chance to learn and adjust. Boehm (1988) argued that
+               organizing each cycle around risk means the most dangerous unknowns get tackled first, while they are still
+               cheap to address.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Iterative projects can be harder to schedule and budget, because the number of
+               cycles is not always known in advance. Without discipline, the project can drift, with each loop adding
+               polish but never reaching a clear finish. Iteration also requires steady customer involvement, which not
+               every client can give.
+            </p>
+
+            <h3>Incremental Models: Deliver in Pieces</h3>
+            <p>
+               An incremental model builds and delivers the system in parts. Each increment adds a usable piece of
+               functionality to what was delivered before. Instead of one big release at the end, the customer receives
+               working value early and often.
+            </p>
+            <p>
+               <strong>Key characteristics:</strong> The overall requirements and architecture are planned up front, but the
+               system is split into deliverable chunks. Each increment may itself follow a short linear sequence.
+            </p>
+            <p>
+               <strong>Advantages:</strong> Users get something useful sooner, which builds trust and produces real feedback.
+               Risk is spread across smaller releases rather than concentrated in one launch. If the budget runs short, the
+               most important features are usually already delivered.
+            </p>
+            <p>
+               <strong>Drawbacks:</strong> Incremental delivery only works if the architecture is solid from the start.
+               Every new piece has to fit with the pieces already in use, and poor planning leads to integration problems,
+               duplicated work, or a system that feels bolted together. Holt (2023) emphasizes that interfaces between
+               parts of a system are where many problems arise, and incremental models create more of those interfaces
+               over time.
+            </p>
+            <p>
+               In practice, most modern teams blend the last two approaches. Agile methods, for example, are both iterative
+               and incremental: they deliver small pieces of working software and refine them in repeated cycles. The
+               categories are less like boxes and more like ingredients that teams combine.
+            </p>
+
+            <h3>Comparing the Models at a Glance</h3>
+            <ul>
+               <li><strong>Linear:</strong> Best when requirements are stable and well understood. Biggest risk: late
+                  discovery of problems.</li>
+               <li><strong>Iterative:</strong> Best when requirements are uncertain or the technology is new. Biggest risk:
+                  drifting schedules and budgets.</li>
+               <li><strong>Incremental:</strong> Best when users need value early and the architecture is clear. Biggest
+                  risk: pieces that do not fit together.</li>
+            </ul>
+
+            <h3>Looking Back at the Outfitter Website</h3>
+            <p>
+               When I look at our outfitter project through this lens, I can see that we planned it as a linear project but
+               lived it as an incremental one. We gathered requirements, designed the pages, built them, tested them, and
+               launched. Then the real system kept growing in increments: new hunts, new pricing, the deposit option, and
+               seasonal updates. The problem was not that the project became incremental. That was natural and healthy. The
+               problem was that we never planned for it. We had no architecture designed to absorb change, no record of how
+               the parts connected, and no process for testing the whole booking journey after each update.
+            </p>
+            <p>
+               If I were starting that project today, I would choose an approach that matches reality. I would plan the core
+               architecture up front, including the website, form, pricing rules, and payment connection, and then deliver
+               and refine features in small increments with a full end-to-end test after each one. The deposit change would
+               have been just another planned increment instead of an emergency.
+            </p>
+
+            <h3>Why Life Cycle Thinking Matters for Digital Systems</h3>
+            <p>
+               Thinking in terms of the full life cycle changes how we design, sustain, and evolve digital systems in at
+               least three ways.
+            </p>
+            <ol>
+               <li>
+                  <strong>Design:</strong> When we know a system will be maintained and changed for years, we design it
+                  differently. We document how the parts connect, choose tools the client can support, and avoid shortcuts
+                  that only make sense if nothing will ever change. Holt (2023) presents the life cycle as something to be
+                  modeled and planned deliberately, not something that just happens to a project.
+               </li>
+               <li>
+                  <strong>Sustainability:</strong> Most of a digital system's life is spent in operation and support, not in
+                  development. Hosting renewals, security patches, plugin updates, payment provider changes, and staff
+                  turnover all happen after launch. ISO/IEC/IEEE 15288 treats operation, maintenance, and disposal as full
+                  life cycle processes alongside development (ISO/IEC/IEEE, 2023). A plan that ignores them leaves the
+                  client with a system that slowly falls apart.
+               </li>
+               <li>
+                  <strong>Evolution:</strong> Digital systems are under constant pressure to change. Customer expectations
+                  shift, platforms update, and business models evolve. Choosing an iterative or incremental model, and
+                  building in regular feedback, gives a system a way to grow without breaking. As Boehm (1988) showed, a
+                  process that expects change and confronts risk early is far more resilient than one that assumes the
+                  first plan was right.
+               </li>
+            </ol>
+            <p>
+               There is also a final stage that is easy to forget: retirement. Every website, app, and database will someday
+               be replaced. Planning for that, including how data will be exported, how customers will be redirected, and
+               how old accounts will be closed, protects the business and its customers when the time comes.
+            </p>
+            <p>
+               For anyone who wants to lead IT work, this may be the most practical lesson of all. A budget, a staffing
+               plan, or a vendor contract that covers only the build is really covering a small slice of the system's life.
+               Life cycle thinking pushes us to ask harder questions at the start: Who will support this in three years?
+               What will it cost to keep running? How will we know when it is time to replace it? Those questions are much
+               easier to answer before launch than after something breaks.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               The biggest shift for me has been letting go of the idea that a project is "done" at launch. Launch is just
+               one point on the life cycle. Linear, iterative, and incremental models each offer a different way to travel
+               that life cycle, and none of them is right for every project. Linear models bring clarity when the path is
+               known. Iterative models help us learn when the path is uncertain. Incremental models deliver value while the
+               path is still being built. The real skill is matching the model to the situation and remembering that the
+               system will keep living, and changing, long after the first version goes live.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Boehm, B. W. (1988). A spiral model of software development and enhancement. <em>Computer, 21</em>(5), 61&ndash;72. <a href="https://doi.org/10.1109/2.59">https://doi.org/10.1109/2.59</a></li>
+                    <li>Holt, J. (2023). <em>Systems engineering demystified: Apply modern, model-based systems engineering techniques to build complex systems</em> (2nd ed.). Packt Publishing.</li>
+                    <li>ISO/IEC/IEEE. (2023). <em>Systems and software engineering &mdash; System life cycle processes</em> (ISO/IEC/IEEE Standard No. 15288:2023). International Organization for Standardization.</li>
+                    <li>Royce, W. W. (1970). Managing the development of large software systems. In <em>Proceedings of IEEE WESCON</em> (pp. 1&ndash;9). IEEE.</li>
+                </ol>
+            </footer>
+         </article>
+
+         <!-- Module 2.1 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>Designing for People: Perception, Attention, and Empathy in Human-Centered Design</h2>
+            </header>
+            <h3>Who Is This Actually For?</h3>
+            <p>
+               In my last two posts, I wrote about a hunting outfitter's booking website: how a deposit change broke the
+               payment page, and how the site kept living and changing long after launch. Both lessons were about the
+               system. This post is about the people using it. Later in this course, I redesigned that booking journey as a
+               mobile prototype, and the most useful question I asked during the whole project was not "How do I build
+               this?" It was "What is the hunter on the other end of this screen actually seeing, thinking, and trying to
+               do?"
+            </p>
+            <p>
+               That question is the heart of designing for people. A system can be technically correct and still fail if
+               the people using it cannot see what matters, cannot decide what to do next, or do not trust it. Designing for
+               people means starting with human perception, attention, and needs, and letting those shape every decision
+               that follows.
+            </p>
+
+            <h3>What Is Human-Centered Design?</h3>
+            <p>
+               Human-centered design (HCD) is an approach that puts the people who will use a product at the center of how
+               it is planned, built, and tested. Instead of designing around what the technology can do or what the
+               business wants to sell, HCD starts by understanding real users, their goals, their limits, and the
+               situations they are in, and then designs to fit them. Two of the most influential descriptions of HCD come
+               from very different places: an international standard and a design studio's field guide.
+            </p>
+
+            <h3>Two Perspectives: ISO 9241-210 and IDEO's Field Guide</h3>
+            <h4>ISO 9241-210: Human-Centered Design as a Disciplined Process</h4>
+            <p>
+               <a href="https://www.iso.org/standard/77520.html">ISO 9241-210</a>, officially titled "Ergonomics of
+               human-system interaction, Part 210: Human-centred design for interactive systems," is one of the oldest and
+               most widely used approaches in the usability world. Franz and Kauer-Franz (2024) note that it was first
+               published in 1999 and that its basic idea has stayed the same for more than 20 years: place users, with their
+               needs and requirements, at the center of development (p. 82). The standard expects design to be based on a
+               real understanding of users, tasks, and the working environment, and it makes clear that research done at a
+               desk is not enough. Users have to be directly involved, their feedback has to be collected, and the design
+               has to be revised based on what they say (Franz &amp; Kauer-Franz, 2024, p. 82).
+            </p>
+            <p>
+               The standard turns that idea into a repeatable process of six steps: plan the human-centered design process,
+               understand and specify the context of use, specify the user requirements, produce design solutions, evaluate
+               the design against the requirements, and finish when the design solutions meet the user requirements, iterating
+               wherever needed (Franz &amp; Kauer-Franz, 2024, p. 83). It also calls for an interdisciplinary team, drawing on
+               strategic, development, marketing, design, and expert perspectives (pp. 82&ndash;83). One line from the reading
+               stuck with me: a project only truly counts as human-centered if the users' perspective is brought in regularly
+               and actively; that part is not optional, it is a duty (p. 83).
+            </p>
+            <p>
+               What stands out to me about ISO 9241-210 is its tone. It treats human-centered design as something that can be
+               planned, documented, and checked. User requirements should be auditable, so everyone can tell whether a
+               requirement has been met (Franz &amp; Kauer-Franz, 2024, p. 86), and designs should be evaluated with real
+               users, because expert reviews alone usually cannot tell you whether people will accept a solution or whether it
+               fits their tasks (p. 87). The process can also plug into either a waterfall or an agile project (p. 82), which
+               connects naturally to the life cycle models from my last post.
+            </p>
+
+            <h4>IDEO's Field Guide: Human-Centered Design as a Mindset</h4>
+            <p>
+               <a href="https://www.designkit.org/resources/1.html">The Field Guide to Human-Centered Design</a> from
+               IDEO.org takes a very different approach. It begins with the belief that the people who face a problem every
+               day are the ones who hold the key to its answer, and it invites designers to work with communities, understand
+               people deeply, generate many ideas, and create solutions rooted in real needs (IDEO.org, 2015, p. 9). The guide
+               organizes the work into three phases, inspiration, ideation, and implementation (p. 11), and aims for solutions
+               that are desirable to people, feasible to build, and viable to sustain (p. 13).
+            </p>
+            <p>
+               Just as important as the process are the seven mindsets behind it: empathy, optimism, iteration, creative
+               confidence, making, embracing ambiguity, and learning from failure (IDEO.org, 2015, p. 10). The guide describes
+               empathy as the capacity to step into other people's shoes and understand their lives (p. 22), and it treats
+               iteration as essential because designers rarely get it right the first time (p. 25).
+            </p>
+
+            <h4>Comparing the Two</h4>
+            <p>
+               At first glance, these two sources look like opposites. ISO reads like an engineering specification. IDEO
+               reads like an invitation to go out and listen. But I see them as two halves of the same practice:
+            </p>
+            <ul>
+               <li><strong>Shared core:</strong> Both put users at the center, both insist on involving real people, and both
+                  treat design as iterative rather than one-and-done.</li>
+               <li><strong>Different emphasis:</strong> ISO focuses on <em>process and evidence</em>: requirements,
+                  evaluation, and accountability. IDEO focuses on <em>empathy and exploration</em>: curiosity, prototyping,
+                  and comfort with not knowing the answer yet.</li>
+               <li><strong>Different audiences:</strong> ISO speaks to the project manager who has to justify decisions.
+                  IDEO speaks to the designer in the field trying to understand someone's life.</li>
+            </ul>
+            <p>
+               As someone working toward IT leadership, I find that I need both. Empathy without structure produces great
+               insights that never get built. Structure without empathy produces well-documented systems that nobody
+               enjoys using. IDEO tells me <em>why</em> to talk to the hunter booking a trip. ISO tells me <em>how</em> to
+               make sure what I learned actually shows up in the final product and gets tested.
+            </p>
+
+            <h3>Perception and Visual Hierarchy: What People Actually See</h3>
+            <p>
+               Empathy matters, but people also share some very human limits in how they see and process information.
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes this point from the very first chapter: our
+               perception is biased by our past experience, our current context, and our goals (Johnson, 2021, p. 1). When
+               experienced web users visit a new site, they expect to find familiar parts, like a site name, navigation, and a
+               checkout step with payment, and they often act on what they expect to see rather than what is actually on the
+               screen (p. 3). That is why Johnson recommends placing controls and information in consistent locations
+               (p. 11). Designing for people means designing for those limits.
+            </p>
+            <p>
+               Johnson also explains that our vision is built to find structure. The Gestalt principles of Proximity and
+               Similarity mean that items placed close together, or that look alike, are seen as belonging together
+               (Johnson, 2021, pp. 15&ndash;19). Information that is structured and brief is faster to scan than the same
+               information written as a block of text (pp. 31&ndash;32). Our eyes respond to contrast and edges more than to
+               absolute color (p. 43), color should never be the only way meaning is shown (p. 54), and because peripheral
+               vision is poor, important messages like errors belong right where the user is already looking (p. 66).
+            </p>
+            <p>
+               One of the most important tools for working with these limits is visual hierarchy, the way a design signals
+               what is most important and where to look first.
+            </p>
+            <p>
+               Kelley Gordon of the Nielsen Norman Group explains that visual hierarchy is created mainly through color
+               and contrast, scale, and grouping (Gordon, 2021), which lines up closely with what Johnson describes about
+               contrast and the Gestalt principles. Elements that contrast with their surroundings draw the eye
+               first, larger elements attract more attention, and proximity, white space, and borders tell people which
+               items belong together (Gordon, 2021). Her article,
+               <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">Visual Hierarchy in UX:
+               Definition</a>, is a good, short read on this.
+            </p>
+            <p>
+               I used these ideas directly in my booking prototype. Here are four examples of how perception and visual
+               hierarchy affect usability:
+            </p>
+            <ol>
+               <li>
+                  <strong>One loud button per screen.</strong> I used a bright orange color only for the main action on each
+                  screen, such as "Continue" or "Confirm booking." Everything else used calmer greens and neutrals. Because
+                  of contrast, a hunter's eye lands on the next step immediately. If every button were orange, nothing would
+                  stand out and the user would have to read everything to find the way forward.
+               </li>
+               <li>
+                  <strong>Grouping prices with their choices.</strong> On the hunt selection screen, each option was a card
+                  with its name, details, and price grouped together inside one border. Grouping told users "this price
+                  belongs to this hunt" without any extra explanation. When prices float far away from the options they
+                  belong to, people make mistakes.
+               </li>
+               <li>
+                  <strong>Errors where the eyes already are.</strong> When the email address in my prototype was missing
+                  part of the address, the error message appeared in red directly under the email field, along with an error
+                  icon and a red border. Following Johnson's advice about peripheral vision, the message sits exactly where
+                  the user is already looking, and it uses an icon and wording, not just color, so it still works for people
+                  who do not see red well.
+               </li>
+               <li>
+                  <strong>Size for importance on the confirmation screen.</strong> The confirmation number and hunt date
+                  were the largest text on the final screen because they are what a customer needs to remember. Smaller
+                  supporting details sat below. Scale did the work of saying "this is the part that matters."
+               </li>
+            </ol>
+            <p>
+               A simple way to test this is to squint at a screen until the text blurs. Whatever still stands out is what
+               your users will notice first. If that is not the most important thing on the page, the hierarchy needs work.
+            </p>
+
+            <h3>Four UX Laws That Explain How People Behave</h3>
+            <p>
+               Jon Yablonski's <a href="https://lawsofux.com/">Laws of UX</a> collects principles from psychology that
+               explain why some designs feel easy and others feel like work (Yablonski, 2024). Four of them are especially
+               useful for thinking about perception and attention.
+            </p>
+
+            <h4>Jakob's Law: People Expect Familiar Patterns</h4>
+            <p>
+               Jakob's Law states that users spend most of their time on other sites, so they prefer your site to work the
+               same way as the sites they already know (Yablonski, 2024, Ch. 1). In my prototype, the back arrow sits in the top
+               left, the main button sits at the bottom, and the progress bar runs across the top, all places people expect
+               them from other apps. This is the same idea as Johnson's perceptual "frames" (Johnson, 2021, p. 3). Breaking
+               those conventions might look creative, but it forces users to relearn basics
+               instead of focusing on booking their hunt. Familiarity is not boring; it is a gift of attention back to the
+               user.
+            </p>
+
+            <h4>Fitts's Law: Make Important Targets Big and Close</h4>
+            <p>
+               Fitts's Law says that the time it takes to reach a target depends on how far away it is and how big it is
+               (Yablonski, 2024, Ch. 2). On a phone, that means important buttons should be large and within easy reach of the
+               thumb. My "Continue" buttons stretch nearly the full width of the screen and sit at the bottom, and the dates
+               in the calendar are large, round targets instead of tiny numbers. For a hunter booking from a truck with cold
+               hands, that difference is real.
+            </p>
+
+            <h4>Hick's Law: More Choices Means Slower Decisions</h4>
+            <p>
+               Hick's Law describes how the time it takes to make a decision increases with the number and complexity of
+               the choices (Yablonski, 2024, Ch. 4). This is why I split the booking into short steps: choose a hunt, then a date,
+               then the group size, then contact details. Each screen asks one question. If all of those choices appeared on
+               one long form, every decision would feel heavier. I also offered only three hunt options, each clearly
+               described, instead of a long menu of every possible variation.
+            </p>
+
+            <h4>Miller's Law: Respect the Limits of Working Memory</h4>
+            <p>
+               Miller's Law comes from George Miller's classic research suggesting that people can hold only about seven,
+               plus or minus two, items in working memory at once (<a href="https://doi.org/10.1037/h0043158">Miller,
+               1956</a>). Yablonski (2024, Ch. 3) points out that the real lesson is not the exact number seven, but the value of
+               organizing information into small, meaningful chunks. My review screen groups the booking into five clear
+               sections, hunt, date, group, contact, and extras, each with its own "Edit" link. The customer never has to
+               remember what they chose three screens ago, because the design remembers for them.
+            </p>
+
+            <h3>Bringing It Together: Empathy Plus Evidence</h3>
+            <p>
+               When I put these ideas side by side, I see a clear pattern. IDEO's empathy mindset helps me understand who
+               the user is and what they care about. ISO 9241-210, as Franz and Kauer-Franz (2024) present it, gives me a
+               disciplined process to turn that understanding
+               into requirements and test it. Johnson's perception research, visual hierarchy, and the four UX laws give me practical, research-based rules
+               for how people perceive and decide, so that my design decisions are not just guesses about taste.
+            </p>
+            <p>
+               I also want to be honest about a limit. Laws and principles describe people in general, but no single law
+               describes <em>my</em> users. A guideline like Miller's Law can tell me to chunk information, but only watching
+               real hunters use the booking flow can tell me which chunks make sense to them. That is exactly where the two
+               sources meet: the principles give me a strong starting point, and human-centered methods tell me whether I got
+               it right.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               Designing for people means accepting that the user is not a machine that will read every word and click
+               exactly where we expect. People scan, get distracted, rely on habits, and have limited time and memory.
+               Human-centered design, whether described through ISO's structured process or IDEO's empathetic mindset, asks
+               us to design around those realities instead of against them. Perception and visual hierarchy decide what
+               people notice, and Jakob's, Fitts's, Hick's, and Miller's laws explain how they behave once they notice it. The
+               result, when it works, is a design that feels obvious to the person using it, and that sense of "this just
+               makes sense" is the clearest sign that we designed for people.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Franz, B., &amp; Kauer-Franz, M. (2024). How to &ldquo;do&rdquo; usability and UX design. In <em>Usability and user experience design: The comprehensive guide to data-driven UX design</em> (pp. 81&ndash;88). Rheinwerk Publishing.</li>
+                    <li>Gordon, K. (2021, January 17). <em>Visual hierarchy in UX: Definition</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/visual-hierarchy-ux-definition/">https://www.nngroup.com/articles/visual-hierarchy-ux-definition/</a></li>
+                    <li>IDEO.org. (2015). <em>The field guide to human-centered design</em>. IDEO.org. <a href="https://www.designkit.org/resources/1.html">https://www.designkit.org/resources/1.html</a></li>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review, 63</em>(2), 81&ndash;97. <a href="https://doi.org/10.1037/h0043158">https://doi.org/10.1037/h0043158</a></li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/">https://lawsofux.com/</a></li>
+                </ol>
+            </footer>
+         </article>
+
+         <!-- Module 2.2 Blog Post Starts here -->
+         <article>
+            <header class="article-header">
+               <h2>The System Should Do the Remembering: Memory, Habits, and What Makes a Design Usable</h2>
+            </header>
+            <h3>"Ready to Merge"? Wait, What Did I Just Do?</h3>
+            <p>
+               Recently, I submitted the pull request for one of these blog posts. I clicked "Create pull request," and GitHub
+               showed me a page with a big green check mark, the words "Ready to merge," and a bright green "Merge pull
+               request" button. For a moment I honestly was not sure what had happened. Was I finished? Was I supposed to
+               click that green button next? It turns out the answer was no. The pull request was already submitted, and
+               merging is my instructor's job. But for a few seconds, a page that was trying to give me good news made me stop,
+               second-guess myself, and go ask for help.
+            </p>
+            <p>
+               Nothing on that page was broken. The problem was a mismatch between what I expected and what the screen told me.
+               My mental model said "submitting means I'm done," while the page's loudest element was inviting me to do
+               something else. That small moment is a good summary of this post: usability is not only about whether a system
+               works, but about how well it fits the way people remember, form habits, and take mental shortcuts.
+            </p>
+
+            <h3>Memory: The Bottleneck We Design Around</h3>
+            <p>
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> makes a point that changed how I look at screens:
+               our attention is limited and our memory is imperfect. Working memory, the "scratch pad" we use to hold what we
+               are doing right now, holds far less than people assume. Johnson notes that more recent research puts its
+               capacity closer to four items, plus or minus one, than to the famous seven (Johnson, 2021, p. 110). It is also
+               volatile: the moment our attention shifts, what we were holding can disappear.
+            </p>
+            <p>
+               The design lesson Johnson draws from this is simple and powerful: user interfaces should help people remember
+               essential information from one moment to the next, and should not require people to remember system status or
+               what they have done (Johnson, 2021, p. 113). He gives a great example: search results pages that do not show the
+               search terms the user just typed. As soon as results appear, attention moves to the results, and many people
+               genuinely cannot remember what they searched for a few seconds earlier (p. 115).
+            </p>
+
+            <h4>Recognition Is Easy; Recall Is Hard</h4>
+            <p>
+               The second principle from Johnson that I want to highlight is from Chapter 9: recognizing something is much
+               easier than recalling it from scratch. That is the idea behind every menu, button, and icon. Johnson summarizes
+               the main design rule behind graphical interfaces as "see and choose is easier than remember and type" (Johnson,
+               2021, p. 148). Passwords are the opposite case, and Johnson points out that because people cannot recall strong
+               passwords, they write them down or make them easy to guess (p. 152). A design that depends on recall pushes
+               people toward workarounds.
+            </p>
+            <figure>
+               <img src="images/review-screen-recognition.png" alt="Mobile booking review screen listing hunt, date, group, contact, and extras, each with an Edit link, above the total of $645" width="300">
+               <figcaption>
+                  Recognition over recall: the review screen shows every choice the customer made, so nothing has to be
+                  remembered from earlier steps. Screenshot of my own pheasant hunt booking prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               I applied this in the pheasant hunt booking prototype I built for this class. The final review screen lists
+               every choice the customer made, including hunt, date, group size, contact information, and extras, with an
+               "Edit" link beside each one. The customer recognizes their choices instead of trying to recall what they
+               picked three screens ago.
+            </p>
+
+            <h3>Mental Models and Habits</h3>
+            <p>
+               A mental model is the picture a person carries in their head of how a system works. Don Norman explains in
+               <em>The Design of Everyday Things</em> that users build these models from what they can see and experience,
+               which he calls the system image, and that when the system image is unclear, people form the wrong model and make
+               mistakes (Norman, 2013). He also describes two "gulfs" people must cross: the gulf of execution, figuring out
+               how to do what they want, and the gulf of evaluation, figuring out whether it worked (Norman, 2013). My GitHub
+               moment was a gulf of evaluation. I had acted, but the system did not make it obvious that I was done.
+            </p>
+            <p>
+               Johnson adds that people focus on their goals and pay little attention to their tools (Johnson, 2021, p. 125),
+               and that we prefer familiar, well-learned paths because they require little thought and protect our limited
+               short-term memory (p. 134). Habits are mental shortcuts. They are what let us drive home without thinking about
+               every turn. In software, they mean users act on what they expect to see, not always on what is actually there.
+               That is why a design that quietly changes the expected path, or puts a tempting button where people expect a
+               "done" message, creates confusion even when every individual element is technically correct.
+            </p>
+
+            <h3>Consistency and Feedback: Two Tools That Lower the Load</h3>
+            <p>
+               If memory is limited and habits are powerful, two design tools become essential: consistency and feedback.
+               Jakob Nielsen's widely used
+               <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">10 Usability Heuristics</a> list
+               "visibility of system status" first and "consistency and standards" fourth, and he also includes "recognition
+               rather than recall" (Nielsen, 2020).
+            </p>
+            <ul>
+               <li>
+                  <strong>Consistency</strong> means the same words, actions, and placements mean the same thing everywhere.
+                  Users should not have to wonder whether different words or actions mean the same thing (Nielsen, 2020).
+                  Consistency lets habits work for the user instead of against them.
+               </li>
+               <li>
+                  <strong>Feedback</strong> means the system tells people what is happening, quickly and clearly. Johnson
+                  ties this to the human action cycle of goal, execute, and evaluate, and recommends giving feedback and
+                  status information so users can see their progress (Johnson, 2021, pp. 135&ndash;138). Without feedback,
+                  users have to hold the system's state in their own working memory, which is exactly where it is least
+                  reliable.
+               </li>
+            </ul>
+            <figure>
+               <img src="images/party-size-feedback.png" alt="Mobile screen showing a hunter counter set to 3, a hunt total of $585, and a green confirmation message reading Updated: 3 hunters, total $585" width="300">
+               <figcaption>
+                  Immediate feedback: changing the group size updates the total right away and confirms the change, so the
+                  customer never has to do the math or wonder whether the tap worked. Screenshot of my own prototype (Roy
+                  Baker, 2026).
+               </figcaption>
+            </figure>
+            <p>
+               Inline error messages are another form of feedback. In my prototype, an email address missing its ending gets a
+               red outline, an error icon, and a plain-language message directly under the field. The user does not need to
+               remember a rule about email formats; the screen tells them exactly what to fix, right where they are already
+               looking.
+            </p>
+            <figure>
+               <img src="images/inline-error-feedback.png" alt="Mobile form with the email field outlined in red, an error icon, and the message Add the ending, like sam.rivera@gmail.com" width="300">
+               <figcaption>
+                  Feedback where the eyes already are: an inline error explains the problem and the fix without making the
+                  user remember any rules. Screenshot of my own prototype (Roy Baker, 2026).
+               </figcaption>
+            </figure>
+
+            <h3>When Poor Design Creates Unnecessary Cognitive Load</h3>
+            <p>
+               Cognitive load is the mental effort it takes to use something. Some of that effort is the real work of the task.
+               The rest is overhead created by the design. Here are examples, from course materials and my own experience, of
+               designs that add overhead people should never have to carry:
+            </p>
+            <ol>
+               <li>
+                  <strong>Search results that forget the search.</strong> Johnson's example of search pages that hide the
+                  terms the user typed forces people to hold those terms in working memory or retype them (Johnson, 2021,
+                  p. 115).
+               </li>
+               <li>
+                  <strong>Modes without feedback.</strong> Johnson explains that people often make mode errors, forgetting
+                  what mode a system is in, especially when the system gives poor feedback about it (Johnson, 2021, p. 114).
+               </li>
+               <li>
+                  <strong>The "Ready to merge" moment.</strong> In my own GitHub experience, the most prominent element after
+                  submitting a pull request was an action I was not supposed to take. A clearer "Submitted for review"
+                  message would have closed the gulf of evaluation immediately.
+               </li>
+               <li>
+                  <strong>Buttons that only work on the label.</strong> While testing my booking prototype, I found that
+                  some "Continue" buttons only responded when you tapped the word itself, not the rest of the orange button.
+                  The whole button looked clickable, so my mental model, and any user's, said "tap anywhere." The design
+                  broke that expectation, and users would have tapped, seen nothing happen, and wondered what was wrong.
+                  Once I fixed it, the behavior matched the appearance everywhere, which is exactly what consistency means.
+               </li>
+            </ol>
+
+            <h3>Tesler's Law: Complexity Has to Live Somewhere</h3>
+            <p>
+               Jon Yablonski's <em>Laws of UX</em> describes Tesler's Law, also known as the law of conservation of
+               complexity: for any system, there is a certain amount of complexity that cannot be reduced (Yablonski, 2024,
+               Ch. 9). The law traces back to Larry Tesler, a computer scientist at Xerox PARC in the mid-1980s. The key
+               question it raises is not whether complexity exists, but who has to deal with it: the people who design and
+               build the system, or the people who use it.
+            </p>
+            <figure>
+               <img src="images/teslers-law-deposit.png" alt="Diagram comparing Design A, where the customer must calculate the deposit and remember the balance and due date, with Design B, where the system calculates amounts, shows them on every step, sends reminders, and confirms payments" width="720">
+               <figcaption>
+                  Tesler's Law applied to a 50% deposit: the complexity of a two-part payment never disappears; the design
+                  decides who carries it. Diagram by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               I saw this clearly in my first blog post's example, when a hunting outfitter asked us to accept 50% deposits.
+               A two-part payment is complex no matter what. Someone has to calculate the deposit, track the balance, remember
+               when it is due, and confirm each payment. If the website simply says "pay 50%," all of that work lands on the
+               customer's limited working memory. If the system calculates both amounts, shows them on every step, and sends a
+               reminder before the balance is due, the same complexity is absorbed by the system. Tesler's Law does not let us
+               delete the complexity, but it does let us choose where it lives, and the usable choice is almost always to move
+               it off the user.
+            </p>
+            <p>
+               Yablonski's chapter on applying psychological principles in design makes a related point: teams get the most
+               out of these laws when they turn them into shared design principles and keep them visible during design
+               reviews, rather than relying on personal taste (Yablonski, 2024, Ch. 11). If I were writing one principle for
+               my own team based on this post, it would be: <strong>"The system does the remembering."</strong>
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               A usable system respects the limits of the people using it. Working memory is small and fragile, so good designs
+               keep important information on the screen and let people recognize instead of recall. People run on habits and
+               mental models, so good designs stay consistent and match expectations. People need to know whether their
+               actions worked, so good designs give clear, immediate feedback. And because some complexity can never be
+               removed, Tesler's Law reminds us to make a deliberate choice about who carries it. When the system does the
+               remembering, the calculating, and the confirming, people can focus on what they actually came to do, whether
+               that is booking a hunt or submitting a pull request without second-guessing a green button.
+            </p>
+            <footer class="article-footer">
+                <h3>Sources:</h3>
+                <ol>
+                    <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                    <li>Nielsen, J. (2020, November 15). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">https://www.nngroup.com/articles/ten-usability-heuristics/</a></li>
+                    <li>Norman, D. A. (2013). <em>The design of everyday things</em> (Rev. and expanded ed.). Basic Books.</li>
+                    <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media. <a href="https://lawsofux.com/teslers-law/">https://lawsofux.com/teslers-law/</a></li>
+                </ol>
+                <p>Image credits: All screenshots and the Tesler's Law diagram were created by Roy Baker (2026) from his own booking prototype and are used with permission.</p>
+            </footer>
+         </article>
+
+         <!-- Module 2.3 Blog Post Starts here -->
+
+         <!-- Module 3.1 Blog Post Starts here -->
+         <article class="blog-3-1">
+            <header class="article-header">
+               <h2>The Biggest Button Wins: How Layout and Controls Steer What Users Do</h2>
+            </header>
+
+            <h3>I Clicked the Green Button</h3>
+            <p>
+               In an earlier post I described a moment of confusion on GitHub. I submitted a pull request, the page said
+               "Ready to merge," and a large green "Merge pull request" button sat in the middle of the screen. That time I
+               stopped and asked for help. On another pull request, I did not stop. I clicked the green button. The page looked
+               like the natural next step, the button was the most noticeable thing on the screen, and clicking it felt like
+               finishing the job. It was not my job to finish. Merging is the instructor's step, and once I merged my own
+               work, the pull request was closed before it could be reviewed. I then had to explain what happened and figure
+               out what link to submit instead.
+            </p>
+            <p>
+               It would be easy to call that a user error and move on. But I did exactly what the screen invited me to do. The
+               layout told me where to look, the control told me what to do, and I followed. That is the subject of this post:
+               visual and interaction design choices do not just decorate an interface; they steer how people move through it.
+            </p>
+
+            <h3>Layout Is a Set of Suggestions</h3>
+            <p>
+               Jeff Johnson's <em>Designing with the Mind in Mind</em> explains why the green button won so easily. Johnson
+               describes the mind as two systems. System one is fast, automatic, and unconscious. System two is slow, deliberate,
+               and conscious, and it is the part of us that thinks it is in charge (Johnson, 2021, p. 157). System one runs
+               10 to 100 times faster, but it works on shortcuts and guesses, and system two is often lazy enough to accept those
+               guesses (pp. 158-159). Because system one reacts first, people sometimes act before their conscious mind has even
+               decided that action is needed (p. 160).
+            </p>
+            <p>
+               Habits make this stronger. Johnson notes that well-learned actions become automatic and use almost none of our
+               limited attention (pp. 162-163). After years of online forms, checkouts, and installers, I have a deeply learned
+               routine: at the end of a process, press the big colorful button. GitHub's layout fed that habit perfectly. My system
+               one recognized the pattern, and my system two never woke up to ask, "Is this actually my step?"
+            </p>
+            <p>
+               This is why I now think of every layout as a set of suggestions. Placement, size, color, and contrast all answer
+               the user's unspoken question, "What should I do next?" Johnson's advice is to guide users toward their goals by
+               giving each choice point a clear information "scent," and to tell users explicitly what they need to know instead
+               of expecting them to deduce it (Johnson, 2021, p. 173). A screen that makes the wrong action the most obvious one
+               is still giving guidance. It is just giving bad guidance.
+            </p>
+
+            <h3>Law 1: The Von Restorff Effect, or Why One Thing Should Stand Out</h3>
+            <p>
+               The Von Restorff Effect, also called the isolation effect, says that when several similar items are present, the
+               one that differs from the rest is the one most likely to be noticed and remembered (Yablonski, 2024, Ch. 8).
+               Yablonski recommends making important information and key actions visually distinctive, but he also warns designers
+               to use restraint so distinctive elements do not compete with each other, and not to rely on color alone, since
+               not everyone perceives color the same way.
+            </p>
+            <p>
+               My GitHub experience is the Von Restorff Effect working exactly as described. The merge button was the only large,
+               saturated green element on a page of gray text and white boxes, so it captured my attention. The law itself is
+               neutral. It will make whatever you highlight the most likely thing to be clicked, so the real design question is
+               <strong>what deserves to stand out for this particular user at this particular moment?</strong> For someone with
+               permission to merge, that button is the right answer. For a student whose work still needs review, the most
+               distinctive element should have been a message like "Submitted. Waiting for instructor review."
+            </p>
+            <figure>
+               <img src="images/von-restorff-choose-hunt.png"
+                    alt="Mobile booking screen titled Choose your hunt. The selected Half-day hunt card is highlighted in green with a thicker border, two other hunt cards are plain white, and a single orange Continue button sits at the bottom.">
+               <figcaption>
+                  Von Restorff in my booking prototype: the selected option is the only green card, and the orange Continue
+                  button is the only orange element on every screen. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               I tried to apply this deliberately in the pheasant hunt booking prototype I built for this course. Every screen
+               has exactly one orange button, the primary action, and nothing else uses that color. When a customer picks a hunt,
+               the selected card turns green, gains a thicker border, and shows a filled radio button, so the difference is
+               carried by shape and position as well as color. Because only one thing on each screen is isolated, the customer
+               never has to wonder which of two loud buttons is the real one.
+            </p>
+
+            <h3>Law 2: The Aesthetic-Usability Effect, or Why Pretty Can Hide Problems</h3>
+            <p>
+               The Aesthetic-Usability Effect says that users often perceive attractive designs as easier to use, and they are
+               more tolerant of minor usability problems when a design looks good (Yablonski, 2024, Ch. 7). The idea comes from
+               a study by Kurosu and Kashimura (1995) at Hitachi's Design Center. They showed participants 26 different layouts
+               for an ATM screen and found that ratings of how easy the layouts looked to use were more strongly tied to how
+               beautiful they looked than to measures of how usable they actually were.
+            </p>
+            <figure>
+               <img src="images/aesthetic-usability-landing.png"
+                    alt="Landing screen for a fictional outfitter called Ridgeview Upland Hunts with a green and gold illustrated field, the headline Guided pheasant hunts booked in about 3 minutes, a checklist of what every hunt includes, and a card that says From 195 dollars per hunter, pay at check-in.">
+               <figcaption>
+                  The prototype's landing screen uses a clean illustration and a calm palette to earn trust, but the price
+                  card underneath states the facts plainly. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               This effect has a helpful side and a dangerous side, and I have experienced both. On the helpful side, a polished
+               design buys goodwill. A customer booking a guided hunt is spending real money with a small business they may have
+               never heard of, and a clean, confident landing page makes the business look trustworthy enough to try. On the
+               dangerous side, polish can hide real problems. In my first blog post I described a hunting outfitter's website
+               where a change to 50% deposits broke the payment page. The booking form looked fine and the website looked fine,
+               and that appearance is part of why nobody suspected a problem until customers could not pay.
+            </p>
+            <p>
+               Kate Moran of the Nielsen Norman Group explains that the effect has limits. An attractive design can make people
+               forgive minor problems, but not major ones, and in usability testing it can mask problems because participants
+               praise the visuals even after struggling with a task (Moran, 2024). Her advice is to watch what people actually do
+               rather than what they say. GitHub's page was polished, professional, and calm, and that polish helped me trust the
+               green button without questioning it. A good-looking screen is a promise, and the interaction logic underneath has
+               to keep that promise.
+            </p>
+
+            <h3>Law 3: Postel's Law, or Why the System Should Bend Instead of the User</h3>
+            <p>
+               Postel's Law comes from early internet engineering: be conservative in what you do and liberal in what you accept
+               from others. Yablonski applies it to interface design by encouraging designers to be flexible and tolerant about
+               the input people provide, to anticipate many kinds of input, and to translate that input into what the system
+               needs, while still defining clear boundaries and giving clear feedback (Yablonski, 2024, Ch. 5).
+            </p>
+            <p>
+               Phone number fields are the classic example. Baymard Institute's checkout testing found that 89% of users enter
+               numerical inputs like phone numbers in several different ways, even when the site shows an example of the format
+               it wants (Scott, 2017). Every site that rejects "(509) 555-0142" because it wanted "509-555-0142" is making the
+               user do the translation work that a computer is much better at. Johnson makes the same point from a cognitive
+               angle: computers are good at calculating and converting, and people are not, so designers should not make people
+               calculate (Johnson, 2021, p. 212).
+            </p>
+            <figure>
+               <img src="images/postels-law-phone-field.png"
+                    alt="Your details form with name, email, and mobile phone fields, each with a green check mark. Helper text under the phone field says Any format works. We text a reminder the day before. The hunting license field is marked optional with the placeholder Add at check-in.">
+               <figcaption>
+                  Postel's Law on the details screen: the phone field accepts any format and says so, and the license number
+                  can wait until check-in. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+            <p>
+               In the prototype, the phone field accepts any format and says so with the helper text "Any format works." The
+               hunting license number is optional and can be added at check-in, because asking for it online would stop people
+               who do not have it in front of them. The "conservative in what you do" half of the law shows up on the calendar.
+               Instead of accepting any date and then returning an error, the calendar only offers dates and times that can
+               actually be booked. Full time slots are grayed out and offer a waitlist, and booked days look different from open
+               days.
+            </p>
+            <figure>
+               <img src="images/calendar-low-risk.png"
+                    alt="Calendar for November 2026 where open days are circled, booked days are underlined and gray, Saturday the 21st is selected in dark green, the 7:30 AM slot shows 3 of 6 spots open with a check mark, and the full 12:30 PM slot is grayed out with the text Full. Join the waitlist instead.">
+               <figcaption>
+                  The calendar is conservative in what it offers: only open dates are tappable, and a full slot explains itself
+                  instead of producing an error. Screenshot by Roy Baker (2026).
+               </figcaption>
+            </figure>
+
+            <h3>Why My Merge Experience Went Wrong (and What Would Have Fixed It)</h3>
+            <p>
+               Putting these ideas together explains my frustrating experience better than "I clicked the wrong thing." Johnson
+               argues that people explore and learn more when a system is low risk, and he lists four ways to create a low-risk
+               environment: prevent errors where possible, deactivate invalid commands, make errors easy to detect, and allow users
+               to undo or correct errors easily (Johnson, 2021, pp. 198-199). My merge experience missed several of these:
+            </p>
+            <ul>
+               <li>
+                  <strong>The error was not prevented.</strong> The most visually isolated element on the page was the action I
+                  should not have taken, which is the Von Restorff Effect working against the user.
+               </li>
+               <li>
+                  <strong>The command was not deactivated for my situation.</strong> Technically I had permission, but the page
+                  had no way to know that, in this workflow, merging was someone else's job.
+               </li>
+               <li>
+                  <strong>The status was not explicit.</strong> "Ready to merge" described the code, not my progress. A message
+                  like "Your pull request is submitted" would have told me I was done, which is the kind of explicit status
+                  Johnson recommends (Johnson, 2021, p. 173).
+               </li>
+               <li>
+                  <strong>Recovery was not easy.</strong> Once the merge happened, there was no simple undo, so a two-second
+                  click turned into a conversation and a workaround.
+               </li>
+            </ul>
+            <p>
+               Compare that with interface logic that works well: the "Undo" message many email apps show for a few seconds after
+               you press Send. It accepts that system one will sometimes act before system two catches up, and it builds a safety
+               net into the interaction instead of blaming the user. That small toast message makes sending email feel low risk,
+               and that is exactly what Johnson means when he says low-risk systems invite people to try things.
+            </p>
+            <p>
+               Wording matters too. Johnson describes the framing effect: people make different decisions depending on how the
+               same choice is worded, because system one reacts to the framing before system two weighs the facts (Johnson, 2021,
+               pp. 205-206). On the prototype's review screen, I chose to frame the payment as "Due today: $0. Free cancellation
+               until Nov 19" rather than leading with the total. Both statements are true, but one makes the customer feel safe
+               enough to finish booking.
+            </p>
+
+            <h3>What I'm Taking Into My Own Designs</h3>
+            <p>
+               As an IT leader, I approve, build, and support a lot of internal tools, and this module changed the questions I
+               plan to ask in design reviews:
+            </p>
+            <ol>
+               <li>What is the single most visually distinctive element on this screen, and is it the right action for this user right now?</li>
+               <li>Does the polish match the function, and have we watched real people complete the task instead of just asking whether they like it?</li>
+               <li>Where are we forcing users to match our format, and could the system accept their input and translate it instead?</li>
+               <li>If someone clicks the loud button by habit, can they see what happened and undo it?</li>
+            </ol>
+
+            <h3>Conclusion</h3>
+            <p>
+               Users rarely read an interface the way designers imagine. They scan, they follow habits, and they let the fastest
+               part of their mind make the first move. Layout and control design decide where that first move goes. The Von
+               Restorff Effect tells us that whatever stands out will be clicked, so designers must choose carefully what stands
+               out. The Aesthetic-Usability Effect tells us that beauty earns trust, so the logic underneath has to deserve it.
+               Postel's Law tells us to bend the system around the user's input instead of bending the user around the system.
+               Johnson's research ties them together: design for system one, protect people from its mistakes, and make recovery
+               easy. I clicked the green button because the interface asked me to. The next time I design a screen, I want the
+               biggest button to be the one that is actually right.
+            </p>
+
+            <footer class="article-footer">
+               <h3>Sources:</h3>
+               <ol>
+                  <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                  <li>Kurosu, M., &amp; Kashimura, K. (1995). Apparent usability vs. inherent usability: Experimental analysis on the determinants of the apparent usability. In <em>Conference Companion on Human Factors in Computing Systems (CHI '95)</em> (pp. 292&ndash;293). ACM. <a href="https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm">https://chi1995.chistatic.hosting.acm.org/proceedings/shortppr/mk_bdy.htm</a></li>
+                  <li>Moran, K. (2024, February 3). <em>The aesthetic-usability effect</em>. Nielsen Norman Group. <a href="https://www.nngroup.com/articles/aesthetic-usability-effect/">https://www.nngroup.com/articles/aesthetic-usability-effect/</a></li>
+                  <li>Scott, E. (2017, November 28). <em>Consider using localized input masks for "phone" and other restricted inputs (64% aren't taking advantage of input masking)</em>. Baymard Institute. <a href="https://baymard.com/research-articles/input-masking-form-field">https://baymard.com/research-articles/input-masking-form-field</a></li>
+                  <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media.</li>
+               </ol>
+               <p>Image credits: All four screenshots are from a booking prototype for a fictional outfitter, designed and captured by Roy Baker (2026), and are used with permission.</p>
+            </footer>
+         </article>
+
+         <!-- Module 3.2 Blog Post Starts here -->
+         <article class="blog-3-2">
+            <header class="article-header">
+               <h2>The Last Ten Seconds: Timing, Motion, and the Ethics of a Good Ending</h2>
+            </header>
+
+            <h3>The Part Customers Remember</h3>
+            <p>
+               In my first blog post I wrote about a hunting outfitter that switched to 50% deposits, and how that change broke
+               the payment page on their booking form. What I didn't think about at the time was <em>where</em> in the journey
+               the failure happened. Customers picked a hunt, chose a date, entered their party size, and filled in their details.
+               Every one of those steps worked. Then, at the very last step, the moment they were ready to commit, the payment
+               page failed. A booking process that was mostly fine ended in a dead end, and that dead end is what people
+               remembered.
+            </p>
+            <p>
+               That experience is a good way into this module's readings, which focus on timing, responsiveness, motion, and
+               errors. Taken together, they argue that how an interaction <strong>feels</strong> is shaped less by how long it
+               lasts or how fast the server is than by a few specific moments: the instant after a tap, the wait while something
+               processes, the moment something goes wrong, and the ending. Those moments also put the most power in the
+               designer's hands, which is why this post ends with ethics.
+            </p>
+
+            <h3>Responsiveness Is a Conversation, Not a Speed</h3>
+            <p>
+               Jeff Johnson opens Chapter 14 of <em>Designing with the Mind in Mind</em> with a claim that surprised me: decades
+               of research show that perceived responsiveness matters more to user satisfaction than raw effectiveness (Johnson,
+               2021, p. 235). He separates responsiveness from performance. Performance is how much computing gets done per unit
+               of time; responsiveness is whether the system keeps up with the person, keeps them informed, and doesn't make them
+               wait unexpectedly. A responsive system lets you know right away that your input was received and gives some idea of
+               how long an operation will take, even when it can't finish immediately (p. 236).
+            </p>
+            <p>
+               Johnson turns this into concrete deadlines based on how the brain works. A button has about 0.1 second to show it
+               was pressed, or the connection between cause and effect starts to break (Johnson, 2021, p. 246). If an operation
+               will take longer than that, the system should acknowledge the action within 0.1 second and show a busy or progress
+               indicator within 1 second (p. 247). About 10 seconds is the span of a "unit task," the chunk of work people hold
+               in mind before taking a mental break, so long delays in the middle of a task are especially disruptive (p. 248).
+               He also gives practical rules for progress indicators: show work remaining rather than work completed, and use
+               human-scale wording like "about 4 minutes" instead of "240 seconds" (pp. 249-250).
+            </p>
+            <p>
+               The way I've come to think about it is that an interface is having a conversation with the user. If you ask a
+               person a question and they stare at you in silence for three seconds, you wonder whether they heard you. Software
+               is no different. Silence after a tap feels broken, even if the system is working hard behind the scenes.
+            </p>
+
+            <h4>UX Law 1: The Doherty Threshold</h4>
+            <p>
+               Jon Yablonski's <em>Laws of UX</em> puts a number on this conversation. The Doherty Threshold says productivity
+               soars when a computer and its users interact at a pace under 400 milliseconds, so that neither has to wait on the
+               other (Yablonski, 2024, Ch. 10). The idea comes from IBM researchers Walter Doherty and Ahrvind Thadani, whose
+               1982 work pushed the accepted standard for response time from 2 seconds down to 400 milliseconds. Yablonski makes
+               the case that speed is not just a technical detail but a core design feature, because slow processing and missing
+               feedback quickly turn into frustration and leave a lasting negative impression.
+            </p>
+            <p>
+               When a real wait can't be avoided, Yablonski recommends managing <em>perceived</em> performance with things like
+               animation and progress bars. In my booking prototype, the processing screen does exactly what Johnson and Yablonski
+               describe. Instead of a spinner on a blank page, it tells the customer what is happening ("Holding your spots"),
+               repeats what they booked (the date and time), and sets an honest expectation ("This takes a few seconds"). The wait
+               is the same length either way, but the customer is never left wondering whether their tap worked.
+            </p>
+
+            <h3>Motion: Helpful Until It Isn't</h3>
+            <p>
+               Motion is part of timing. A short animation can show where something came from or where it went, confirm that an
+               item was added, or keep someone oriented during a wait. Johnson points out that when someone drags or resizes an
+               object, the on-screen feedback must never lag more than 0.1 second behind their hand, or hand-eye coordination
+               falls apart (Johnson, 2021, p. 246). Good motion is fast, follows the user's action, and means something.
+            </p>
+            <p>
+               But motion that delights one person can make another person physically ill. The W3C's accessibility guidance
+               explains that some people experience distraction or nausea from animated content, including people with vestibular
+               disorders, and recommends that non-essential motion triggered by user interactions can be turned off (World Wide Web
+               Consortium [W3C], 2023). One accepted technique is the CSS <code>prefers-reduced-motion</code> media query, which
+               respects the reduced-motion setting someone has chosen on their device. I added it to this site: the navigation
+               links have a short hover transition, and the stylesheet turns that transition off for anyone who has asked their
+               device to reduce motion. It is a small thing, but it is the difference between motion that serves the user and
+               motion that serves the designer's taste.
+            </p>
+
+            <h3>Designing for the Moments People Remember</h3>
+
+            <h4>UX Law 2: The Peak-End Rule</h4>
+            <p>
+               The Peak-End Rule says that people judge an experience largely by how they felt at its most intense point and at
+               its end, rather than by the total or average of every moment (Yablonski, 2024, Ch. 6). Yablonski adds that people
+               recall negative experiences more vividly than positive ones, which means a single bad moment can outweigh a lot
+               of good ones.
+            </p>
+            <p>
+               The research behind the rule is memorable in its own right. Kahneman, Fredrickson, Schreiber, and Redelmeier (1993)
+               had participants hold a hand in painfully cold water in two trials. The short trial was 60 seconds at 14&deg;C.
+               The long trial was the same 60 seconds followed by 30 more seconds while the water warmed slightly to 15&deg;C,
+               which was still painful but less so. When asked which trial to repeat, most participants chose the longer one.
+               They endured more total pain because the memory of the long trial ended on a better note.
+            </p>
+            <p>
+               This is exactly why the outfitter's payment failure hurt so much. It was the worst moment of the process and also
+               the last one, so it served as both the peak and the end. In my redesign, I put a lot of effort into the final
+               screen. "You're booked, Sam!" comes with a large check mark, a summary card, a short "Before you go" list, buttons to
+               add the hunt to a calendar or get directions, and a reminder that plans can be changed or cancelled for free until
+               two days before the hunt. The goal is for the last thing a customer feels to be confidence, not relief that it
+               finally worked.
+            </p>
+
+            <h4>Errors Are Peaks, Too</h4>
+            <p>
+               If negative moments are remembered most vividly, then error handling is one of the most important parts of an
+               experience to design. Johnson's Chapter 15 separates two types of errors. <strong>Mistakes</strong> are errors of
+               conscious decision based on a faulty mental model, while <strong>slips</strong> are unintended actions, like
+               sending a text to the wrong person (Johnson, 2021, pp. 259-260). Each type needs a different kind of design help.
+               Slips can be reduced with clear status, large and well-spaced targets, and a "process funnel" that keeps people on
+               a straight path to their goal (pp. 267-268). Recovery is the other half: Johnson recommends making actions
+               reversible, the way airlines and hotels let customers cancel reservations without penalty for a period of time,
+               and offering undo wherever possible (pp. 269-271).
+            </p>
+            <p>
+               He also warns about a trap that I recognize from my own experience. Confirmation dialogs are meant to protect people
+               from risky actions, but because the answer is usually "yes," confirming becomes an automatic habit, and people click
+               through without thinking. Johnson calls this a capture slip, and it defeats the purpose of the confirmation
+               (Johnson, 2021, pp. 271-272). A better safety net is often reversibility, like the free cancellation window in my
+               prototype, because it protects people <em>after</em> the slip instead of hoping they read one more dialog.
+            </p>
+
+            <h4>UX Law 3: Fitts's Law, Even in Cold Hands</h4>
+            <p>
+               Johnson's Chapter 13 explains Fitts's Law: the larger a target is and the closer it is to where the pointer or
+               finger starts, the faster and more accurately people can hit it (Johnson, 2021, p. 225). He opens the chapter
+               by listing reasons a person's hand might not be steady, including stress, medication, a bumpy ride, or simply an
+               unfamiliar device. My customers are hunters checking a booking on their phone in a cold truck or at a
+               windy check-in table. Cold, gloved fingers are exactly the situation Fitts's Law warns about, so every primary
+               button in the prototype spans the full width of the screen and sits low where the thumb can reach it, and the
+               smaller paired buttons on the confirmation screen are spaced apart so a slip doesn't trigger the wrong action.
+            </p>
+
+            <div class="image-bar">
+               <figure>
+                  <img src="images/extras-nothing-preselected.png"
+                       alt="Extras screen with three optional add-ons (bird cleaning, field lunch, shotgun rental), all unchecked, and the text Nothing is added unless you choose it. A running total of 585 dollars appears above the Continue to review button.">
+                  <figcaption>Nothing pre-checked: extras are opt-in and the running total stays visible.</figcaption>
+               </figure>
+               <figure>
+                  <img src="images/processing-honest-wait.png"
+                       alt="Processing dialog with a spinner and the text Holding your spots, Saturday, Nov 21 at 7:30 AM, This takes a few seconds.">
+                  <figcaption>An honest wait: what is happening, for which booking, and roughly how long.</figcaption>
+               </figure>
+               <figure>
+                  <img src="images/confirmed-peak-end.png"
+                       alt="Confirmation screen reading You're booked, Sam! with a summary card for a half-day pheasant hunt on Saturday, Nov 21, a Before you go checklist, Add to calendar and Get directions buttons, and a note that plans can be changed or cancelled free until Nov 19.">
+                  <figcaption>The end of the journey is designed to leave the customer confident, not just finished.</figcaption>
+               </figure>
+            </div>
+            <p class="image-credit">Screenshots from Roy Baker's pheasant hunt booking prototype for a fictional outfitter (2026).</p>
+
+            <h3>With Power Comes Responsibility</h3>
+            <p>
+               Everything above can be turned around. The same psychology that helps people can be used to push them. Yablonski's
+               final chapter, "With Power Comes Responsibility," makes the point that technology shapes behavior and that the
+               psychological principles in his book can just as easily be used to exploit people as to help them (Yablonski, 2024,
+               Ch. 12). Designers, he argues, have a responsibility to think about the consequences of what they build and to ask
+               whether a design serves the user's goals or only the business's metrics.
+            </p>
+            <p>
+               The Federal Trade Commission has documented what happens when that responsibility is ignored. Its staff report
+               describes "dark patterns" as design practices that trick or manipulate people into buying products or giving up
+               their privacy, and it found these patterns across many industries, from e-commerce to subscriptions to cookie
+               banners (Federal Trade Commission [FTC], 2022). Examples include hidden recurring charges, key terms buried in
+               dense text, and privacy choices designed to be hard to reject. The report also makes clear that these practices
+               can violate the law.
+            </p>
+            <p>
+               What struck me most is that every law in this post has a dark version. Looking at them side by side helped me
+               define where the line is:
+            </p>
+
+            <div class="two-column">
+               <section class="column">
+                  <h4>Persuasion That Helps</h4>
+                  <ul>
+                     <li><strong>Doherty Threshold:</strong> fast feedback and honest progress messages so people know their action worked.</li>
+                     <li><strong>Peak-End Rule:</strong> a clear, useful ending with the real total, next steps, and a way to cancel.</li>
+                     <li><strong>Fitts's Law:</strong> making the action the user came to do big and easy to reach.</li>
+                     <li><strong>Scarcity:</strong> showing "3 of 6 spots open" because it is true and helps people plan.</li>
+                  </ul>
+               </section>
+               <section class="column">
+                  <h4>Persuasion That Exploits</h4>
+                  <ul>
+                     <li><strong>Doherty Threshold:</strong> fake "searching for the best price" delays designed to make a result seem more valuable.</li>
+                     <li><strong>Peak-End Rule:</strong> a cheerful confirmation screen that distracts from fees added at the last step.</li>
+                     <li><strong>Fitts's Law:</strong> a huge "Accept all" button next to a tiny "Manage settings" link.</li>
+                     <li><strong>Scarcity:</strong> countdown timers and "only 1 left!" messages that are not real.</li>
+                  </ul>
+               </section>
+            </div>
+
+            <p>
+               The Doherty example deserves a closer look, because Yablonski himself notes that purposefully adding a delay can
+               increase a process's perceived value and build trust (Yablonski, 2024, Ch. 10). That can be ethical. A brief pause
+               that lets someone see their booking being confirmed may genuinely reassure them. But if the pause exists to make a
+               trivial process look like hard work, or to keep someone on a page longer, it is deception dressed up as
+               reassurance. My test is simple: <strong>would the technique still work if the user understood exactly what it was
+               doing?</strong> An honest progress message would. A fake countdown timer would not.
+            </p>
+            <p>
+               I applied that test to my prototype. The Extras screen says "Nothing is added unless you choose it," every add-on
+               starts unchecked, and the running total is always visible. Nothing is pre-selected, nothing is hidden until the end,
+               and the cancellation policy appears before payment, not after. As someone who leads IT teams and approves the
+               systems other people have to use every day, I think this test belongs in design reviews right next to performance
+               and security.
+            </p>
+
+            <h3>Conclusion</h3>
+            <p>
+               Timing, motion, and error handling are not polish added at the end of a project. They are how an interface talks to
+               people. Johnson's research shows that the human brain runs on deadlines: 0.1 second to feel cause and effect, 1
+               second to keep a conversation going, 10 seconds to hold a task in mind. The Doherty Threshold reminds us that speed
+               is a design feature. The Peak-End Rule reminds us that people remember the worst moment and the last moment, so
+               errors and endings deserve the most care. Fitts's Law reminds us that real hands, sometimes cold and shaky, have to
+               hit what we design. And Yablonski's final chapter, backed by the FTC's findings, reminds us that the same knowledge
+               can help or exploit. The outfitter's customers deserved an ending that worked. Every user deserves an ending that is
+               honest.
+            </p>
+
+            <footer class="article-footer">
+               <h3>Sources:</h3>
+               <ol>
+                  <li>Federal Trade Commission. (2022). <em>Bringing dark patterns to light</em> [Staff report]. <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf">https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf</a></li>
+                  <li>Johnson, J. (2021). <em>Designing with the mind in mind: Simple guide to understanding user interface design guidelines</em> (3rd ed.). Morgan Kaufmann.</li>
+                  <li>Kahneman, D., Fredrickson, B. L., Schreiber, C. A., &amp; Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. <em>Psychological Science, 4</em>(6), 401&ndash;405. <a href="https://doi.org/10.1111/j.1467-9280.1993.tb00589.x">https://doi.org/10.1111/j.1467-9280.1993.tb00589.x</a></li>
+                  <li>World Wide Web Consortium. (2023). <em>Understanding success criterion 2.3.3: Animation from interactions</em>. W3C Web Accessibility Initiative. <a href="https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions">https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions</a></li>
+                  <li>Yablonski, J. (2024). <em>Laws of UX: Using psychology to design better products &amp; services</em> (2nd ed.). O&rsquo;Reilly Media.</li>
+               </ol>
+               <p>Image credits: The three screenshots are from a booking prototype for a fictional outfitter, and the page header illustration was created for this site. All were designed by Roy Baker (2026) and are used with permission.</p>
+            </footer>
+         </article>
+
+      </main>
+<!-- Page Footer  -->
+      <footer class="page-footer">
+       <p>Copyright &copy; 2025</p>
+      </footer>
+   </body>
+</html>
