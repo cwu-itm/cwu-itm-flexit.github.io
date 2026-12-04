@@ -1,485 +1,189 @@
 /* ---------------------------------------------------
-   FONT IMPORTS
+   FONTS (reused from my blog styles)
 --------------------------------------------------- */
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
 
 /* ---------------------------------------------------
-   GLOBAL BASE STYLES
+   COLOR AND BASE
 --------------------------------------------------- */
+:root {
+  --green-dark: #2f4a35;
+  --green-deep: #1f2f23;
+  --gold: #e8b04b;
+  --cream: #f6f3ea;
+  --text: #2b2b2b;
+  --muted: #555;
+}
+
 html {
   font-size: 16px;
   font-family: 'Roboto', sans-serif;
-  scroll-behavior: smooth;
-  color: #333;
+  color: var(--text);
+  background-color: var(--cream);
 }
 
 body {
   margin: 0 auto;
+  max-width: 60rem;
   padding: 2rem 1rem;
-  max-width: 960px;
-  background-color: #fff;
-  font-weight: 400;
   line-height: 1.6;
 }
 
-
 /* ---------------------------------------------------
-   HEADINGS
+   HEADER
 --------------------------------------------------- */
-h1, h2, h3 {
+.hero {
+  background: linear-gradient(135deg, var(--green-deep), var(--green-dark));
+  color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  border-bottom: 6px solid var(--gold);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1,
+h2 {
   font-family: 'Oswald', sans-serif;
-  font-weight: 700;
-  color: #111;
+  line-height: 1.2;
 }
 
 h1 {
-  font-size: 2.6rem;
-  margin-bottom: 1.2rem;
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 600;
+  max-width: 40rem;
 }
 
 h2 {
-  font-size: 2rem;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
+  margin: 0 0 1rem;
+  font-size: 1.9rem;
+  color: var(--green-dark);
 }
-
-h3 {
-  font-size: 1.4rem;
-  margin-top: 1.5rem;
-  margin-bottom: 0.6rem;
-}
-
 
 /* ---------------------------------------------------
-   PARAGRAPHS AND LISTS
+   MAIN CONTENT
 --------------------------------------------------- */
-p {
-  margin-bottom: 1.2rem;
-  font-size: 1rem;
+main section {
+  margin-top: 2.5rem;
 }
 
-ul, ol {
-  padding-left: 1.5rem;
-  margin-bottom: 1.5rem;
-}
-
-li {
-  margin-bottom: 0.5rem;
-  font-size: 1rem;
-}
-
-
-/* ---------------------------------------------------
-   MODULE / BLOG POST BOX
---------------------------------------------------- */
-.blog-post,
-.module-box {
-  background: #fff;
-  border: 1px solid #eee;
-  padding: 2rem;
-  margin-bottom: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-}
-
-/* Optional heading box for modules */
-.module-heading {
-  border: 2px solid #f5c9e0;
-  padding: 1rem 1.5rem;
-  border-radius: 10px;
-  margin-bottom: 2rem;
-  background-color: #fff7fb;
-}
-
-.module-heading h1 {
-  margin: 0;
-  font-size: 1.8rem;
-  color: #1f1f1f;
-}
-
-
-/* ---------------------------------------------------
-   COMPARISON TABLE (Styled)
---------------------------------------------------- */
-.comparison-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 2rem 0;
-  font-size: 0.95rem;
-  background-color: #fff;
-  border: 1px solid #ddd;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.comparison-table caption {
-  caption-side: top;
-  font-size: 1.4rem;
-  font-weight: 600;
-  padding: 1rem;
-  background-color: #f8f8f8;
-  color: #222;
-  border-bottom: 1px solid #ddd;
-  font-family: 'Oswald', sans-serif;
-}
-
-.comparison-table thead {
-  background-color: #f1f1f1;
-}
-
-.comparison-table th,
-.comparison-table td {
-  padding: 1rem;
-  text-align: left;
-  vertical-align: top;
-  border-bottom: 1px solid #eee;
-}
-
-.comparison-table th {
-  font-weight: 600;
-  color: #222;
-  font-family: 'Oswald', sans-serif;
-}
-
-.comparison-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.comparison-table tbody tr:nth-child(even) {
-  background-color: #fafafa;
-}
-
-
-/* ---------------------------------------------------
-   FOOTER / REFERENCES
---------------------------------------------------- */
-footer.blog-footer {
-  margin-top: 3rem;
-  border-top: 1px solid #ddd;
-  padding-top: 1.5rem;
-  font-size: 0.95rem;
-  color: #444;
-}
-
-footer.blog-footer h2,
-footer.blog-footer h3 {
-  font-family: 'Oswald', sans-serif;
-  font-size: 1.2rem;
-  margin-bottom: 1rem;
-}
-
-footer.blog-footer ul {
-  list-style: none;
-  padding-left: 0;
-}
-
-footer.blog-footer li {
-  margin-bottom: 0.6rem;
-}
-
-.image-credits {
-  background-color: #f9f9f9;
-  border: 1px solid #ddd;
-  padding: 1rem 1.2rem;
-  margin-top: 1.5rem;
-  border-radius: 8px;
-}
-
-
-/* ---------------------------------------------------
-   BLOCKQUOTE & EMPHASIS
---------------------------------------------------- */
-blockquote {
-  margin: 1.5rem 0;
-  padding: 1rem 1.5rem;
-  background-color: #f3f4f6;
-  border-left: 4px solid #ccc;
-  font-style: italic;
-  color: #555;
-}
-
-
-/* ---------------------------------------------------
-   RESPONSIVE DESIGN
---------------------------------------------------- */
-@media screen and (max-width: 768px) {
-  html {
-    font-size: 15px;
-  }
-
-  h1 {
-    font-size: 2rem;
-  }
-
-  h2 {
-    font-size: 1.6rem;
-  }
-
-  .blog-post,
-  .module-box {
-    padding: 1.5rem;
-  }
-
-  .comparison-table th,
-  .comparison-table td {
-    padding: 0.75rem;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  html {
-    font-size: 14px;
-  }
-
-  .comparison-table caption {
-    font-size: 1.1rem;
-  }
-}
-
-
-/* ---------------------------------------------------
-   MODULE 3.1: BLOG POST STYLES
---------------------------------------------------- */
-
-/* Blog headings: background color, contrasting text, 16px padding */
-.article-header {
-  background-color: #2f4a35;
-  color: #ffffff;
-  padding: 1rem;
-  border-radius: 6px;
-}
-
-.article-header h2 {
-  margin: 0;
-  color: #ffffff;
-}
-
-/* Blog content (everything except the heading): 0 top/bottom, 16px left/right */
-article > *:not(.article-header) {
-  padding: 0 1rem;
-}
-
-/* Responsive images: full width up to 480px */
-img {
-  display: block;
-  width: 100%;
-  max-width: 30rem;
-  height: auto;
-}
-
-figure {
-  margin: 1.5rem 0;
-}
-
-/* Paragraphs, lists, and figcaptions: weight 300, 14px */
-p,
-ul,
-ol,
-li,
-figcaption {
-  font-weight: 300;
-  font-size: 0.875rem;
-}
-
-figcaption {
-  margin-top: 0.5rem;
-  color: #444;
-  font-style: italic;
-}
-
-
-/* ---------------------------------------------------
-   MODULE 3.2: PAGE HEADER, LOGO, AND NAVIGATION
---------------------------------------------------- */
-
-/* Main page header: background image with 16px padding */
-.page-header {
-  background-color: #2f4a35; /* fallback if the image does not load */
-  background-image: url("../images/header-field.jpg");
-  background-size: cover;
-  background-position: center top;
-  padding: 1rem;
-  min-height: 10rem;
-  border-radius: 8px;
-  margin-bottom: 2rem;
-}
-
-/* Header bar and navigation menu: flexbox row with logo on the left and links on the right */
-.header-bar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  background-color: rgba(20, 35, 24, 0.85);
-  padding: 0.75rem 1rem;
-  border-radius: 6px;
-}
-
-/* Text-based logo replaces the old "Portfolio" heading */
-.logo {
-  margin: 0;
-  font-size: 1.5rem;
-  line-height: 1.1;
-}
-
-.logo a {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  color: #ffffff;
-  text-decoration: none;
-}
-
-.logo-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 50%;
-  background-color: #e8b04b;
-  color: #1f2f23;
+.about p,
+.portfolio > p {
+  max-width: 42rem;
   font-size: 1.1rem;
-  letter-spacing: 0.05rem;
+  margin: 0 0 1.5rem;
 }
 
-.logo-text {
-  display: flex;
-  flex-direction: column;
+/* Hidden from view but still read by screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
-.logo-tagline {
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.15rem;
-  text-transform: uppercase;
-  color: #f3dfb0;
-}
-
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem;
+/* ---------------------------------------------------
+   NAVIGATION CARDS
+--------------------------------------------------- */
+.work-nav ul {
   list-style: none;
   margin: 0;
   padding: 0;
-}
-
-.nav-links li {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 400;
-}
-
-.nav-links a {
-  display: block;
-  padding: 0.5rem 0.75rem;
-  color: #ffffff;
-  text-decoration: none;
-  font-family: 'Oswald', sans-serif;
-  letter-spacing: 0.05rem;
-  text-transform: uppercase;
-  border-radius: 4px;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.nav-links a:hover,
-.nav-links a:focus-visible {
-  background-color: #e8b04b;
-  color: #1f2f23;
-}
-
-.nav-links a:focus-visible,
-.logo a:focus-visible {
-  outline: 2px solid #ffffff;
-  outline-offset: 2px;
-}
-
-
-/* ---------------------------------------------------
-   MODULE 3.2: TWO-COLUMN LAYOUT (FLEXBOX)
---------------------------------------------------- */
-.blog-3-2 .two-column {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  padding: 0 1rem;
-  margin-bottom: 1.5rem;
-}
-
-.two-column .column {
-  flex: 1 1 18rem;
-  padding: 1rem 1.25rem;
-  border-radius: 8px;
-  background-color: #f6f3ea;
-  border-top: 4px solid #2f4a35;
-}
-
-.two-column .column:last-child {
-  border-top-color: #b3401a;
-}
-
-.two-column h4 {
-  margin-top: 0;
-}
-
-
-/* ---------------------------------------------------
-   MODULE 3.2: IMAGE BAR (GRID)
---------------------------------------------------- */
-.blog-3-2 .image-bar {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1.25rem;
+}
+
+.work-nav a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  height: 100%;
+  box-sizing: border-box;
   padding: 1.5rem;
-  margin: 2rem 0 0.5rem;
-  background-color: #2f4a35;
-  border-radius: 8px;
+  background-color: #fff;
+  border: 1px solid #ddd6c4;
+  border-top: 5px solid var(--green-dark);
+  border-radius: 10px;
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
-.image-bar figure {
-  margin: 0;
-  padding: 0.75rem;
-  background-color: #ffffff;
-  border-radius: 6px;
+.work-nav a:hover,
+.work-nav a:focus-visible {
+  border-top-color: var(--gold);
+  box-shadow: 0 6px 16px rgba(31, 47, 35, 0.15);
+  transform: translateY(-3px);
 }
 
-.image-bar img {
-  width: 100%;
-  max-width: 30rem;
-  border-radius: 4px;
+.work-nav a:focus-visible {
+  outline: 3px solid var(--green-dark);
+  outline-offset: 3px;
 }
 
-.image-bar figcaption {
-  font-style: normal;
-  color: #333;
+.card-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  color: #8a5a00;
 }
 
-.image-credit {
-  font-style: italic;
-  color: #555;
+.card-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--green-deep);
 }
 
-@media screen and (max-width: 768px) {
-  .blog-3-2 .image-bar {
-    grid-template-columns: 1fr;
-    justify-items: center;
+.card-text {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------
+   FOOTER
+--------------------------------------------------- */
+.page-footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #ddd6c4;
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------------------------------------------------
+   SMALL SCREENS AND REDUCED MOTION
+--------------------------------------------------- */
+@media screen and (max-width: 600px) {
+  .hero {
+    padding: 2rem 1.25rem;
+  }
+
+  h1 {
+    font-size: 1.9rem;
   }
 }
 
-
-/* ---------------------------------------------------
-   MODULE 3.2: RESPECT REDUCED-MOTION SETTINGS
---------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-    scroll-behavior: auto !important;
+  .work-nav a {
+    transition: none;
+  }
+
+  .work-nav a:hover,
+  .work-nav a:focus-visible {
+    transform: none;
   }
 }
